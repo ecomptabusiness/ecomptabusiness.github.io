@@ -92,7 +92,7 @@ a{color:inherit}img{max-width:100%;height:auto;display:block}
       <div class="win"><div class="bar"><s></s><s></s><s></s><em>eCompta TVA — Tableau de bord</em></div><img src="dashboard.webp" width="1600" height="955" alt="Tableau de bord d'eCompta TVA : crédit de TVA, TVA exigible, TVA déductible, graphique de l'année et contrôles du mois"></div>
       <div class="tamp"><i>✓</i><div>Relevé EDI « Traité »<small>sur Simpl-TVA</small></div></div>
     </div>
-    <div class="pied"><span><b>Mensuelle ou trimestrielle</b></span><span><b>Plusieurs sociétés</b> dans un seul logiciel</span><span><b>Données sur votre PC</b>, rien en ligne</span><span><b>Licence à vie</b></span></div>
+    <div class="pied"><span><b>Mensuelle ou trimestrielle</b></span><span><b>Plusieurs sociétés</b> dans un seul logiciel</span><span><b>Données sur votre PC</b>, rien en ligne</span><span><b>Licence 1 an ou à vie</b></span></div>
   </div>
 </section>
 
@@ -168,22 +168,26 @@ tr:last-child td{border-bottom:0}
 .tarifs h2{font-size:clamp(30px,4vw,44px)}
 .prix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
 .pr{border:1.5px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;background:var(--card)}
-.pr.top{border-color:var(--blue);box-shadow:0 18px 44px rgba(37,99,235,.14)}
+.pr.top{border-color:var(--blue);box-shadow:0 18px 44px rgba(37,99,235,.14);position:relative}
+.pr .badge{position:absolute;top:-13px;left:24px;background:var(--blue);color:#fff;font:700 12.5px/1 Inter,sans-serif;padding:7px 12px;border-radius:99px}
+.tarifs .sub{color:var(--soft);max-width:640px;margin:10px 0 0}
 .pr h3{font-size:20px}
 .pr .m{font:800 clamp(34px,4vw,44px)/1 Manrope,Inter,sans-serif;white-space:nowrap}
 .pr .m small{font-size:16px;font-weight:600;color:var(--soft)}
-.pr ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--soft);flex:1}
+.pr ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;align-content:start;color:var(--soft);flex:1}
 .pr li::before{content:"✓  ";color:var(--green);font-weight:800}
 .note{color:var(--soft);font-size:14px;margin-top:16px}
 @media(max-width:900px){.prix{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band tarifs" id="tarifs"><div class="wrap">
-  <h2>Un paiement, une licence à vie</h2>
+  <h2>Choisissez votre licence</h2>
+  <p class="sub">Essayez eCompta TVA gratuitement pendant 7 jours, puis choisissez la formule qui vous convient. Les deux licences donnent accès à toutes les fonctions.</p>
   <div class="prix">
-    <div class="pr"><h3>Application Excel</h3><div class="m">250 <small>DH</small></div><ul><li>Une société, toutes les années</li><li>Déclaration, EDI, écritures</li><li>Vidéo de prise en main</li></ul><a class="btn g" href="#contact">Commander</a></div>
-    <div class="pr top"><h3>eCompta TVA · Windows</h3><div class="m" style="font-size:30px;padding-block:6px">Sur demande</div><ul><li>Sociétés illimitées sur un PC</li><li>RAS, délais 69-21, anomalies</li><li>Mises à jour incluses</li></ul><a class="btn p" href="#telecharger">⤓ Télécharger</a></div>
-    <div class="pr"><h3>Cabinet</h3><div class="m" style="font-size:30px;padding-block:6px">Sur demande</div><ul><li>Plusieurs postes</li><li>Version adaptée à vos banques</li><li>Accompagnement à l'installation</li></ul><a class="btn" href="#contact">Nous contacter</a></div>
+    <div class="pr"><h3>Licence 1 an</h3><div class="m">499 <small>DH / an</small></div><ul><li>Toutes les fonctions du logiciel</li><li>Sociétés illimitées sur un PC</li><li>Mises à jour incluses pendant 1 an</li><li>Assistance par WhatsApp</li><li>Rappel automatique un mois avant l'échéance</li><li>Passage à la licence à vie possible à tout moment</li></ul><a class="btn g" href="#telecharger">⤓ Essai gratuit 7 jours</a></div>
+    <div class="pr top"><span class="badge">Le plus avantageux</span><h3>Licence à vie</h3><div class="m">949 <small>DH</small></div><ul><li>Toutes les fonctions du logiciel</li><li>Sociétés illimitées sur un PC</li><li><b>Payée une seule fois, sans renouvellement</b></li><li>Mises à jour incluses</li><li>Assistance par WhatsApp</li><li>Rentabilisée dès la 2<sup>e</sup> année</li></ul><a class="btn p" href="#telecharger">⤓ Essai gratuit 7 jours</a></div>
+    <div class="pr"><h3>Application Excel</h3><div class="m">250 <small>DH</small></div><ul><li>Une société, toutes les années</li><li>Déclaration, EDI, écritures</li><li>Vidéo de prise en main</li></ul><a class="btn" href="#contact">Commander</a></div>
   </div>
+  <p class="note">Licence 1 an : à l'échéance, le logiciel se bloque jusqu'au renouvellement, mais vos sociétés et vos saisies restent conservées sur votre PC. Cabinet avec plusieurs postes : <a href="#contact">contactez-nous</a>.</p>
   <p class="note">La licence est liée à un ordinateur. Paiement par virement bancaire ; un reçu de paiement vous est remis.</p>
 </div></section>
 
@@ -229,6 +233,7 @@ details p{margin:0 0 16px;color:var(--soft)}
     <details><summary>Puis-je reprendre les mois déjà déclarés ?</summary><p>Oui : le logiciel importe les encaissements et déductions des mois passés depuis un fichier Excel, en gardant le mois de déclaration de chaque ligne.</p></details>
     <details><summary>Déclaration mensuelle ou trimestrielle ?</summary><p>Les deux. Vous choisissez la périodicité dans les paramètres de chaque société ; le relevé EDI prend alors le bon régime.</p></details>
     <details><summary>Combien de sociétés puis-je suivre ?</summary><p>Autant que vous voulez sur le même ordinateur, avec une page « Mes sociétés » qui montre la TVA du mois de chacune.</p></details>
+    <details><summary>Que se passe-t-il à la fin de la licence 1 an ?</summary><p>Un mois avant l'échéance, le logiciel vous prévient chaque semaine. Si vous ne renouvelez pas, il se bloque à la date prévue, mais vos sociétés et vos saisies restent sur votre ordinateur : elles réapparaissent dès que vous entrez la nouvelle clé. Vous pouvez aussi passer à la licence à vie.</p></details>
     <details><summary>Comment recevoir les nouvelles versions ?</summary><p>Le logiciel vérifie à l'ouverture s'il existe une version plus récente et l'installe en un clic, sans toucher à vos sociétés ni à votre licence.</p></details>
   </div>
 </div></section>
