@@ -28,6 +28,9 @@ a{color:inherit}img{max-width:100%;height:auto;display:block}
 .btn.g{background:#107c41;border-color:#107c41;color:#fff}
 .btn:focus-visible,a:focus-visible{outline:3px solid #f5b800;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.vid .sub{color:var(--soft);margin:10px 0 0}
+.yt{position:relative;aspect-ratio:16/9;margin-top:26px;border-radius:18px;overflow:hidden;background:#0f1d47;box-shadow:0 24px 60px rgba(15,29,71,.22)}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
@@ -80,7 +83,7 @@ a{color:inherit}img{max-width:100%;height:auto;display:block}
       </div>
       <div>
         <p>eCompta TVA reprend vos encaissements et vos factures d'achat, remplit les lignes de la déclaration DGI et produit le relevé EDI des déductions à importer sur Simpl-TVA.</p>
-        <div class="acts"><a class="btn p" href="#telecharger">⤓ Essai gratuit 7 jours</a><a class="btn" href="https://youtu.be/MXgJxk9orDE" target="_blank" rel="noopener">▶ Voir la vidéo</a></div>
+        <div class="acts"><a class="btn p" href="#telecharger">⤓ Essai gratuit 7 jours</a><a class="btn" href="#video">▶ Voir la vidéo</a></div>
       </div>
     </div>
     <ul class="lignes" aria-label="Lignes calculées">
@@ -110,6 +113,12 @@ a{color:inherit}img{max-width:100%;height:auto;display:block}
 .f .img{border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 44px rgba(15,29,71,.12);background:#fff}
 @media(max-width:860px){.f,.f:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.f:nth-of-type(even) .t{order:0}}
 </style>
+<section class="band vid" id="video"><div class="wrap">
+  <h2>eCompta TVA en 6 minutes</h2>
+  <p class="sub">De la saisie au relevé EDI pour Simpl-TVA : regardez la démonstration complète.</p>
+  <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/zzvJQkxy1uU?rel=0" title="Démonstration eCompta TVA" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</div></section>
+
 <section class="band fonc" id="fonctions"><div class="wrap">
   <h2>Tout le travail de la TVA, du relevé bancaire au dépôt</h2>
   <p class="intro">Le logiciel suit l'ordre de votre travail chaque mois ou chaque trimestre : saisir, contrôler, déclarer, puis passer les écritures.</p>
@@ -207,7 +216,7 @@ tr:last-child td{border-bottom:0}
   <div>
     <h2>Télécharger eCompta TVA</h2>
     <p><b style="color:#fff">Essai gratuit de 7 jours, avec toutes les fonctions, sans clé et sans paiement.</b> Ensuite, activez-le avec la clé que nous vous envoyons : vos sociétés et vos saisies sont conservées. Tout reste sur votre ordinateur.</p>
-    <div class="acts" style="margin-top:22px"><a class="btn p" id="dlbtn" href="https://github.com/ecomptabusiness/ecompta-tva/releases/latest/download/eCompta_TVA_Setup.exe">⤓ Télécharger — essai gratuit 7 jours</a><a class="btn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)" href="https://youtu.be/MXgJxk9orDE" target="_blank" rel="noopener">▶ Vidéo d'installation</a></div>
+    <div class="acts" style="margin-top:22px"><a class="btn p" id="dlbtn" href="https://github.com/ecomptabusiness/ecompta-tva/releases/latest/download/eCompta_TVA_Setup.exe">⤓ Télécharger — essai gratuit 7 jours</a><a class="btn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)" href="https://youtu.be/zzvJQkxy1uU" target="_blank" rel="noopener">▶ Voir la démonstration</a></div>
     <p class="req">Windows 10 ou 11, 64 bits · environ 250 Mo d'espace disque · Internet utile pour les mises à jour seulement.</p>
   </div>
   <ol class="etapes">
