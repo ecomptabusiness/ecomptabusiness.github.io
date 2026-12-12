@@ -1,11 +1,45 @@
 {
  "regles": "Instagram comptabilite_pro_ : 3 posts par jour (9h, 13h, 19h, Africa/Casablanca). Contenu éducatif (comptabilité, fiscalité, nouveautés des lois au Maroc) et quiz, sans publicité de l'application sauf 'lien dans la bio'. Ne jamais répéter un sujet de cette liste.",
  "publies": [
-  {"date": "2026-12-12", "type": "LF", "sujet": "LF 2027 : IR des salariés (tranche 60 000 DH, frais pro 45 %, charges de famille 700 DH, stage 8 000 DH)"},
-  {"date": "2026-12-12", "type": "QUIZ", "sujet": "Taux de TVA des opérations de banque et de crédit (10 %)"},
-  {"date": "2026-12-13", "type": "FICHE", "sujet": "Amortissement linéaire en 4 étapes"},
-  {"date": "2026-12-13", "type": "LF", "sujet": "LF 2027 : entreprises (IS 40 % hydrocarbures/ciment, avance 3 % import, prix de transfert, auto-entrepreneur 100 000 DH)"},
-  {"date": "2026-12-13", "type": "QUIZ", "sujet": "Dotation amortissement 1re année au prorata (10 000 DH)"},
-  {"date": "2026-12-14", "type": "AGENDA", "sujet": "Échéances fiscales de janvier 2027"}
+  {
+   "date": "2026-12-12",
+   "type": "LF",
+   "sujet": "LF 2027 : IR des salariés (tranche 60 000 DH, frais pro 45 %, charges de famille 700 DH, stage 8 000 DH)"
+  },
+  {
+   "date": "2026-12-12",
+   "type": "QUIZ",
+   "sujet": "Taux de TVA des opérations de banque et de crédit (10 %)"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "FICHE",
+   "sujet": "Amortissement linéaire en 4 étapes"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "LF",
+   "sujet": "LF 2027 : entreprises (IS 40 % hydrocarbures/ciment, avance 3 % import, prix de transfert, auto-entrepreneur 100 000 DH)"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "QUIZ",
+   "sujet": "Dotation amortissement 1re année au prorata (10 000 DH)"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "AGENDA",
+   "sujet": "Échéances fiscales de janvier 2027"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "FICHE",
+   "sujet": "Écriture de liquidation de la TVA mensuelle (4455, 34552, 34551, 4456, 3456)"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "QUIZ",
+   "sujet": "Loi 69-21 : délai de paiement maximal convenu (120 jours, 60 jours par défaut)"
+  }
  ]
 }
