@@ -40,6 +40,21 @@
    "date": "2026-12-14",
    "type": "QUIZ",
    "sujet": "Loi 69-21 : délai de paiement maximal convenu (120 jours, 60 jours par défaut)"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "ASTUCE",
+   "sujet": "Excel : passer du TTC au HT (=TTC/(1+taux), ARRONDI, taux en cellule)"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "FICHE",
+   "sujet": "Paiements en espèces : plafonds 5 000 DH/jour et 50 000 DH/mois, TVA perdue, amende 6 % (art. 11-II, 106-II, 193)"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "QUIZ",
+   "sujet": "Taux normal de la cotisation minimale IS (0,25 %, minimum 3 000 DH)"
   }
  ]
 }
