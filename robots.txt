@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /_social/
+Disallow: /_blog/
 
 Sitemap: https://ecompta.pro/sitemap.xml
