@@ -55,6 +55,21 @@
    "date": "2026-12-15",
    "type": "QUIZ",
    "sujet": "Taux normal de la cotisation minimale IS (0,25 %, minimum 3 000 DH)"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "LF",
+   "sujet": "LF 2027 : TVA et contrôle (sable exonéré, TVA sur marge marchands de biens, restitution excédent RAS TVA, astreinte 500 DH/jour plafonnée 50 000 DH)"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "FICHE",
+   "sujet": "Écriture d'une facture d'achat de marchandises (6111, 34552, 4411) et règlement (5141)"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "QUIZ",
+   "sujet": "Durée de conservation des documents comptables (10 ans, loi 9-88 et CGI art. 211)"
   }
  ]
 }
