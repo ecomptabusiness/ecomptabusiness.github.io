@@ -59,7 +59,7 @@
   {
    "date": "2026-12-16",
    "type": "LF",
-   "sujet": "LF 2027 : TVA et contrôle (sable exonéré, TVA sur marge marchands de biens, restitution excédent RAS TVA, astreinte 500 DH/jour plafonnée 50 000 DH)"
+   "sujet": "LF 2027 : TVA et contrôle (attestation fiscale 90 jours, TVA sur marge marchands de biens dès 1/7/2027, restitution excédent RAS TVA, astreinte 500 DH/jour plafonnée 50 000 DH) ; corrigé : exonération du sable retirée par le Parlement"
   },
   {
    "date": "2026-12-16",
@@ -70,6 +70,21 @@
    "date": "2026-12-16",
    "type": "QUIZ",
    "sujet": "Durée de conservation des documents comptables (10 ans, loi 9-88 et CGI art. 211)"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "AGENDA",
+   "sujet": "Échéances fiscales du 31 décembre 2026 (4e acompte IS, TVA novembre, IR salaires, RAS loyers)"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "FICHE",
+   "sujet": "Provision pour client douteux (3424, 6196, 3942, calcul sur HT, recours judiciaire 12 mois)"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "QUIZ",
+   "sujet": "Plafond d'amortissement déductible des voitures de tourisme (400 000 DH TTC depuis LF 2025)"
   }
  ]
 }
