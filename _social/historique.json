@@ -100,6 +100,21 @@
    "date": "2026-12-18",
    "type": "QUIZ",
    "sujet": "Date limite de déclaration et paiement CNSS sur Damancom (le 10 du mois suivant)"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "LF",
+   "sujet": "LF 2027 : chèques impayés, contribution libératoire 1,5 % sur les amendes (art. 7 ter, plafonds 10 000/50 000 DH, payée en 2027)"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "FICHE",
+   "sujet": "Variation de stock de marchandises (annulation stock initial, constatation stock final, 6114/3111, achats revendus)"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "QUIZ",
+   "sujet": "Cadeaux publicitaires : valeur unitaire maximale déductible (100 DH, art. 10-I-B)"
   }
  ]
 }
