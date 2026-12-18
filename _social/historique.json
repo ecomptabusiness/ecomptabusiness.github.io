@@ -115,6 +115,21 @@
    "date": "2026-12-19",
    "type": "QUIZ",
    "sujet": "Cadeaux publicitaires : valeur unitaire maximale déductible (100 DH, art. 10-I-B)"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "ASTUCE",
+   "sujet": "Excel : rapprochement bancaire avec NB.SI (feuilles Banque et 5141, filtrer les 0)"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "FICHE",
+   "sujet": "Charges constatées d'avance au 31/12 (3491/6134, prorata assurance, contrepassation au 1/1)"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "QUIZ",
+   "sujet": "Délai de déclaration du résultat fiscal IS (3 mois après clôture, art. 20-I CGI)"
   }
  ]
 }
