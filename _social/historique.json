@@ -130,6 +130,21 @@
    "date": "2026-12-20",
    "type": "QUIZ",
    "sujet": "Délai de déclaration du résultat fiscal IS (3 mois après clôture, art. 20-I CGI)"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "LF",
+   "sujet": "LF 2027 : IR hors salaires (profit foncier seuil 200 000 DH, primes retraite 18 %, taux spécifique 28 % en 2027 vers 20 % en 2031, cessions de titres hors intermédiaire déclarées dans le mois)"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "FICHE",
+   "sujet": "Comptabiliser la paie en 4 écritures (6171/4432, retenues 4441 et 4452, 6174, paiements 5141)"
+  },
+  {
+   "date": "2026-12-21",
+   "type": "QUIZ",
+   "sujet": "Compte PCM des intérêts des emprunts (6311, vs 6147 services bancaires)"
   }
  ]
 }
