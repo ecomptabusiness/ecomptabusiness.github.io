@@ -1,150 +1,165 @@
 {
- "regles": "Instagram comptabilite_pro_ : 3 posts par jour (9h, 13h, 19h, Africa/Casablanca). Contenu éducatif (comptabilité, fiscalité, nouveautés des lois au Maroc) et quiz, sans publicité de l'application sauf 'lien dans la bio'. Ne jamais répéter un sujet de cette liste.",
- "publies": [
-  {
-   "date": "2026-12-12",
-   "type": "LF",
-   "sujet": "LF 2027 : IR des salariés (tranche 60 000 DH, frais pro 45 %, charges de famille 700 DH, stage 8 000 DH)"
-  },
-  {
-   "date": "2026-12-12",
-   "type": "QUIZ",
-   "sujet": "Taux de TVA des opérations de banque et de crédit (10 %)"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "FICHE",
-   "sujet": "Amortissement linéaire en 4 étapes"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "LF",
-   "sujet": "LF 2027 : entreprises (IS 40 % hydrocarbures/ciment, avance 3 % import, prix de transfert, auto-entrepreneur 100 000 DH)"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "QUIZ",
-   "sujet": "Dotation amortissement 1re année au prorata (10 000 DH)"
-  },
-  {
-   "date": "2026-12-14",
-   "type": "AGENDA",
-   "sujet": "Échéances fiscales de janvier 2027"
-  },
-  {
-   "date": "2026-12-14",
-   "type": "FICHE",
-   "sujet": "Écriture de liquidation de la TVA mensuelle (4455, 34552, 34551, 4456, 3456)"
-  },
-  {
-   "date": "2026-12-14",
-   "type": "QUIZ",
-   "sujet": "Loi 69-21 : délai de paiement maximal convenu (120 jours, 60 jours par défaut)"
-  },
-  {
-   "date": "2026-12-15",
-   "type": "ASTUCE",
-   "sujet": "Excel : passer du TTC au HT (=TTC/(1+taux), ARRONDI, taux en cellule)"
-  },
-  {
-   "date": "2026-12-15",
-   "type": "FICHE",
-   "sujet": "Paiements en espèces : plafonds 5 000 DH/jour et 50 000 DH/mois, TVA perdue, amende 6 % (art. 11-II, 106-II, 193)"
-  },
-  {
-   "date": "2026-12-15",
-   "type": "QUIZ",
-   "sujet": "Taux normal de la cotisation minimale IS (0,25 %, minimum 3 000 DH)"
-  },
-  {
-   "date": "2026-12-16",
-   "type": "LF",
-   "sujet": "LF 2027 : TVA et contrôle (attestation fiscale 90 jours, TVA sur marge marchands de biens dès 1/7/2027, restitution excédent RAS TVA, astreinte 500 DH/jour plafonnée 50 000 DH) ; corrigé : exonération du sable retirée par le Parlement"
-  },
-  {
-   "date": "2026-12-16",
-   "type": "FICHE",
-   "sujet": "Écriture d'une facture d'achat de marchandises (6111, 34552, 4411) et règlement (5141)"
-  },
-  {
-   "date": "2026-12-16",
-   "type": "QUIZ",
-   "sujet": "Durée de conservation des documents comptables (10 ans, loi 9-88 et CGI art. 211)"
-  },
-  {
-   "date": "2026-12-17",
-   "type": "AGENDA",
-   "sujet": "Échéances fiscales du 31 décembre 2026 (4e acompte IS, TVA novembre, IR salaires, RAS loyers)"
-  },
-  {
-   "date": "2026-12-17",
-   "type": "FICHE",
-   "sujet": "Provision pour client douteux (3424, 6196, 3942, calcul sur HT, recours judiciaire 12 mois)"
-  },
-  {
-   "date": "2026-12-17",
-   "type": "QUIZ",
-   "sujet": "Plafond d'amortissement déductible des voitures de tourisme (400 000 DH TTC depuis LF 2025)"
-  },
-  {
-   "date": "2026-12-18",
-   "type": "LF",
-   "sujet": "LF 2027 : timbre voitures de luxe (5/12/18/25 %), seuil RAS loyers 60 000 DH, enregistrement des actes à droits prescrits, références fiscales dans les actes de cession d'immeuble"
-  },
-  {
-   "date": "2026-12-18",
-   "type": "FICHE",
-   "sujet": "Report du déficit fiscal (art. 12 CGI : 4 exercices, part amortissements sans limite, cotisation minimale due)"
-  },
-  {
-   "date": "2026-12-18",
-   "type": "QUIZ",
-   "sujet": "Date limite de déclaration et paiement CNSS sur Damancom (le 10 du mois suivant)"
-  },
-  {
-   "date": "2026-12-19",
-   "type": "LF",
-   "sujet": "LF 2027 : chèques impayés, contribution libératoire 1,5 % sur les amendes (art. 7 ter, plafonds 10 000/50 000 DH, payée en 2027)"
-  },
-  {
-   "date": "2026-12-19",
-   "type": "FICHE",
-   "sujet": "Variation de stock de marchandises (annulation stock initial, constatation stock final, 6114/3111, achats revendus)"
-  },
-  {
-   "date": "2026-12-19",
-   "type": "QUIZ",
-   "sujet": "Cadeaux publicitaires : valeur unitaire maximale déductible (100 DH, art. 10-I-B)"
-  },
-  {
-   "date": "2026-12-20",
-   "type": "ASTUCE",
-   "sujet": "Excel : rapprochement bancaire avec NB.SI (feuilles Banque et 5141, filtrer les 0)"
-  },
-  {
-   "date": "2026-12-20",
-   "type": "FICHE",
-   "sujet": "Charges constatées d'avance au 31/12 (3491/6134, prorata assurance, contrepassation au 1/1)"
-  },
-  {
-   "date": "2026-12-20",
-   "type": "QUIZ",
-   "sujet": "Délai de déclaration du résultat fiscal IS (3 mois après clôture, art. 20-I CGI)"
-  },
-  {
-   "date": "2026-12-21",
-   "type": "LF",
-   "sujet": "LF 2027 : IR hors salaires (profit foncier seuil 200 000 DH, primes retraite 18 %, taux spécifique 28 % en 2027 vers 20 % en 2031, cessions de titres hors intermédiaire déclarées dans le mois)"
-  },
-  {
-   "date": "2026-12-21",
-   "type": "FICHE",
-   "sujet": "Comptabiliser la paie en 4 écritures (6171/4432, retenues 4441 et 4452, 6174, paiements 5141)"
-  },
-  {
-   "date": "2026-12-21",
-   "type": "QUIZ",
-   "sujet": "Compte PCM des intérêts des emprunts (6311, vs 6147 services bancaires)"
-  }
- ]
+  "regles": "Instagram comptabilite_pro_ : 3 posts par jour (9h, 13h, 19h, Africa/Casablanca). Contenu éducatif (comptabilité, fiscalité, nouveautés des lois au Maroc) et quiz, sans publicité de l'application sauf 'lien dans la bio'. Ne jamais répéter un sujet de cette liste.",
+  "publies": [
+    {
+      "date": "2026-12-12",
+      "type": "LF",
+      "sujet": "LF 2027 : IR des salariés (tranche 60 000 DH, frais pro 45 %, charges de famille 700 DH, stage 8 000 DH)"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "QUIZ",
+      "sujet": "Taux de TVA des opérations de banque et de crédit (10 %)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "FICHE",
+      "sujet": "Amortissement linéaire en 4 étapes"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "LF",
+      "sujet": "LF 2027 : entreprises (IS 40 % hydrocarbures/ciment, avance 3 % import, prix de transfert, auto-entrepreneur 100 000 DH)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "QUIZ",
+      "sujet": "Dotation amortissement 1re année au prorata (10 000 DH)"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "AGENDA",
+      "sujet": "Échéances fiscales de janvier 2027"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "FICHE",
+      "sujet": "Écriture de liquidation de la TVA mensuelle (4455, 34552, 34551, 4456, 3456)"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "QUIZ",
+      "sujet": "Loi 69-21 : délai de paiement maximal convenu (120 jours, 60 jours par défaut)"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "ASTUCE",
+      "sujet": "Excel : passer du TTC au HT (=TTC/(1+taux), ARRONDI, taux en cellule)"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "FICHE",
+      "sujet": "Paiements en espèces : plafonds 5 000 DH/jour et 50 000 DH/mois, TVA perdue, amende 6 % (art. 11-II, 106-II, 193)"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "QUIZ",
+      "sujet": "Taux normal de la cotisation minimale IS (0,25 %, minimum 3 000 DH)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "LF",
+      "sujet": "LF 2027 : TVA et contrôle (attestation fiscale 90 jours, TVA sur marge marchands de biens dès 1/7/2027, restitution excédent RAS TVA, astreinte 500 DH/jour plafonnée 50 000 DH) ; corrigé : exonération du sable retirée par le Parlement"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "FICHE",
+      "sujet": "Écriture d'une facture d'achat de marchandises (6111, 34552, 4411) et règlement (5141)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "QUIZ",
+      "sujet": "Durée de conservation des documents comptables (10 ans, loi 9-88 et CGI art. 211)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "AGENDA",
+      "sujet": "Échéances fiscales du 31 décembre 2026 (4e acompte IS, TVA novembre, IR salaires, RAS loyers)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "FICHE",
+      "sujet": "Provision pour client douteux (3424, 6196, 3942, calcul sur HT, recours judiciaire 12 mois)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "QUIZ",
+      "sujet": "Plafond d'amortissement déductible des voitures de tourisme (400 000 DH TTC depuis LF 2025)"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "LF",
+      "sujet": "LF 2027 : timbre voitures de luxe (5/12/18/25 %), seuil RAS loyers 60 000 DH, enregistrement des actes à droits prescrits, références fiscales dans les actes de cession d'immeuble"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "FICHE",
+      "sujet": "Report du déficit fiscal (art. 12 CGI : 4 exercices, part amortissements sans limite, cotisation minimale due)"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "QUIZ",
+      "sujet": "Date limite de déclaration et paiement CNSS sur Damancom (le 10 du mois suivant)"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "LF",
+      "sujet": "LF 2027 : chèques impayés, contribution libératoire 1,5 % sur les amendes (art. 7 ter, plafonds 10 000/50 000 DH, payée en 2027)"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "FICHE",
+      "sujet": "Variation de stock de marchandises (annulation stock initial, constatation stock final, 6114/3111, achats revendus)"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "QUIZ",
+      "sujet": "Cadeaux publicitaires : valeur unitaire maximale déductible (100 DH, art. 10-I-B)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "ASTUCE",
+      "sujet": "Excel : rapprochement bancaire avec NB.SI (feuilles Banque et 5141, filtrer les 0)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "FICHE",
+      "sujet": "Charges constatées d'avance au 31/12 (3491/6134, prorata assurance, contrepassation au 1/1)"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "QUIZ",
+      "sujet": "Délai de déclaration du résultat fiscal IS (3 mois après clôture, art. 20-I CGI)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "LF",
+      "sujet": "LF 2027 : IR hors salaires (profit foncier seuil 200 000 DH, primes retraite 18 %, taux spécifique 28 % en 2027 vers 20 % en 2031, cessions de titres hors intermédiaire déclarées dans le mois)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "FICHE",
+      "sujet": "Comptabiliser la paie en 4 écritures (6171/4432, retenues 4441 et 4452, 6174, paiements 5141)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "QUIZ",
+      "sujet": "Compte PCM des intérêts des emprunts (6311, vs 6147 services bancaires)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "ASTUCE",
+      "sujet": "Clôture 2026 : 4 contrôles au 31/12 (inventaire stocks, PV caisse 5161, lettrage tiers, factures non parvenues / à établir)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "FICHE",
+      "sujet": "Cession d'une immobilisation en 3 écritures (6193/28xx, sortie 28xx+6513/2xxx, prix 3481/7513/4455)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "QUIZ",
+      "sujet": "Date limite de la déclaration annuelle des traitements et salaires (avant le 1er mars, art. 79 ; 1er mars 2027)"
+    }
+  ]
 }
