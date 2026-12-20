@@ -160,6 +160,16 @@
       "date": "2026-12-22",
       "type": "QUIZ",
       "sujet": "Date limite de la déclaration annuelle des traitements et salaires (avant le 1er mars, art. 79 ; 1er mars 2027)"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "EPINGLE",
+      "sujet": "Commencez ici : présentation du compte (3 rendez-vous par jour, programme de la semaine, pour qui) — à épingler"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "REEL",
+      "sujet": "Reel clôture : factures non parvenues (61xx/4417) et factures à établir (3427/71xx), contrepassation au 1/1"
     }
   ]
 }
