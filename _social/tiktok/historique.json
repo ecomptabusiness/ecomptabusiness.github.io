@@ -37,6 +37,12 @@
    "type": "PROMO",
    "sujet": "Vidéo explicative eCompta TVA (offre 399 DH)",
    "fichier": "tiktok/tiktok_demo_ecompta.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "type": "QUIZ",
+   "sujet": "SIERREUR pour masquer #N/A de RECHERCHEV",
+   "fichier": "tiktok/2026-12-28_tk.mp4"
   }
  ]
 }
