@@ -1,0 +1,71 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Cairo;font-weight:800;src:url(fonts/cairo-arabic-800-normal.woff2)}
+@font-face{font-family:Cairo;font-weight:800;src:url(fonts/cairo-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:Cairo;font-weight:700;src:url(fonts/cairo-arabic-700-normal.woff2)}
+@font-face{font-family:Cairo;font-weight:700;src:url(fonts/cairo-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Cairo,sans-serif;color:#fff;background:linear-gradient(170deg,#0e4a2c,#062016 70%);position:relative}
+body:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:60px 60px}
+.brand{position:absolute;top:150px;left:0;right:0;text-align:center;font:800 34px Cairo;letter-spacing:2px;color:#9fe3b8}
+.tag{position:absolute;top:215px;left:50%;transform:translateX(-50%);background:#ffd23f;color:#1a1400;font:800 44px Cairo;padding:6px 40px;border-radius:50px;direction:rtl;white-space:nowrap}
+.q{position:absolute;top:330px;left:60px;right:60px;text-align:center;font:800 64px/1.35 Cairo;direction:rtl}
+.q b{color:#ffd23f;unicode-bidi:plaintext}
+.opts{position:absolute;left:70px;right:70px;display:flex;flex-direction:column;gap:26px}
+.o{display:flex;align-items:center;gap:26px;background:#fff;color:#1d2b22;border-radius:26px;padding:20px 30px;min-height:118px;font:800 46px/1.3 Cairo;box-shadow:0 18px 40px rgba(0,0,0,.35);direction:rtl}
+.o .l{flex:none;width:78px;height:78px;border-radius:50%;background:#107c41;color:#fff;display:flex;align-items:center;justify-content:center;font:800 44px Cairo}
+.o .t{flex:1;unicode-bidi:plaintext;text-align:right}
+.f{direction:ltr;unicode-bidi:isolate;display:inline-block;background:rgba(0,0,0,.25);padding:0 14px;border-radius:10px;color:#ffd23f;font-weight:800}
+.o.ok{background:#1fae5b;color:#fff}.o.ok .l{background:#fff;color:#1fae5b}
+.o.ko{opacity:.35}
+.cd{position:absolute;left:50%;transform:translateX(-50%);width:170px;height:170px}
+.cd svg{position:absolute;inset:0}
+.cd span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 84px Cairo}
+.cap{position:absolute;top:1525px;left:40px;right:150px;text-align:center;direction:rtl;font:800 50px/1.35 Cairo}
+.cap span{background:rgba(0,0,0,.4);padding:8px 28px;border-radius:22px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.ex{position:absolute;left:70px;right:70px;background:rgba(255,255,255,.1);border:3px solid #9fe3b8;border-radius:26px;padding:24px 34px;font:700 42px/1.45 Cairo;direction:rtl;text-align:right}
+.end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(160deg,#0d1740,#06102a);opacity:0;padding:0 70px}
+.end .h{font:800 64px/1.35 Cairo;direction:rtl}
+.end .lg{width:190px;height:190px;border-radius:46px;background:linear-gradient(135deg,#4aa3ff,#1c5fe0);font:800 150px/190px Cairo;margin:40px 0 20px}
+.end .nm{font:800 96px Cairo}
+.end .ft{font:700 40px/1.5 Cairo;color:#bcd0ff;margin-top:20px;direction:rtl}
+.end .bio{margin-top:50px;background:#ffd23f;color:#1a1400;font:800 54px Cairo;padding:14px 46px;border-radius:60px;direction:rtl}
+.end.g{background:linear-gradient(170deg,#0e4a2c,#062016 70%)}
+</style></head><body>
+<div class="brand">EXCEL PRO</div>
+<div class="tag" id="tag"></div>
+<div class="q" id="q"></div>
+<div class="opts" id="opts"></div>
+<div class="cd" id="cd"><svg viewBox="0 0 170 170"><circle cx="85" cy="85" r="74" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="14"/><circle id="arc" cx="85" cy="85" r="74" fill="none" stroke="#ffd23f" stroke-width="14" stroke-linecap="round" transform="rotate(-90 85 85)" stroke-dasharray="465" stroke-dashoffset="0"/></svg><span id="cdn">5</span></div>
+<div class="ex" id="ex"></div>
+<div class="cap" id="cap"></div>
+<div class="end" id="end"></div>
+<script>
+const E=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-E(x),3);
+const $=id=>document.getElementById(id);
+let P, T={};
+function setup(p){P=p;
+ $('tag').textContent=p.tag||'🧠 سؤال اليوم';
+ $('q').innerHTML=p.question;
+ $('opts').innerHTML=p.options.map((o,i)=>`<div class="o" id="o${i}"><div class="l">${'ABCD'[i]}</div><div class="t">${o}</div></div>`).join('');
+ $('ex').innerHTML='✅ '+p.explication;
+
+ if(p.promo) $('end').innerHTML=`<div class="h">${p.promo_q||'ولكن إلا بغيتي التصريح ديال TVA يتحسب أوتوماتيك ؟'}</div><div class="lg">e</div><div class="nm">eCompta TVA</div><div class="ft">التصريح · Relevé EDI · RAS · آجال الأداء</div><div class="bio">الرابط فالبيو ↑</div>`;
+ else {$('end').classList.add('g');$('end').innerHTML=`<div class="h">شحال جبتي ؟ 👇<br>كتب الجواب ديالك فالكومنتير</div><div class="nm" style="margin-top:60px;font-size:80px">EXCEL PRO</div><div class="ft" style="color:#9fe3b8">تابعنا باش ما يفوتكش سؤال غدا 🔔</div>`;}
+ lay(); if(P._capTop>1700) throw new Error('TROP LONG: raccourcir la question / les options / l explication ('+Math.round(P._capTop)+')');
+ T={rev:8.2, end:14.0, dur: 16.5}; return T;}
+function lay(){const st=s=>{const e=$(s),o=e.style.transform;e.style.transform='none';const r=e.getBoundingClientRect();e.style.transform=o;return r;};
+ const qh=st('q').bottom; $('opts').style.top=(qh+50)+'px';
+ const ob=$('opts').offsetTop+$('opts').offsetHeight; $('cd').style.top=(ob+40)+'px'; $('ex').style.top=(ob+40)+'px';
+ const exb=$('ex').offsetTop+$('ex').offsetHeight; P._capTop=Math.max(1525, ob+250, exb+30); $('cap').style.top=P._capTop+'px';}
+function render(t){lay();
+ $('tag').style.opacity=eo(t/.4); $('q').style.opacity=eo((t-.2)/.5); $('q').style.transform=`translateY(${(1-eo((t-.2)/.5))*40}px)`;
+ P.options.forEach((o,i)=>{const e=$('o'+i), a=eo((t-.9-i*.18)/.45); e.style.opacity=a; e.style.transform=`translateX(${(1-a)*-120}px)`;
+   e.className='o'+(t>=T.rev?(i==P.bonne?' ok':' ko'):''); if(t>=T.rev&&i==P.bonne){const s=1+.06*Math.sin(Math.min(1,(t-T.rev)/.35)*Math.PI);e.style.transform=`scale(${s})`;} if(t>=T.rev&&i!=P.bonne) e.style.opacity=.35;});
+ const c0=2.4, rem=Math.max(0,T.rev-c0-(t-c0)); const cdv=t>=c0&&t<T.rev;
+ $('cd').style.opacity=cdv?eo((t-c0)/.3):0; $('cdn').textContent=Math.max(1,Math.ceil(rem*5/(T.rev-c0)));
+ $('arc').setAttribute('stroke-dashoffset', 465*(1-rem/(T.rev-c0)));
+ $('ex').style.opacity=eo((t-T.rev-.5)/.5); $('ex').style.transform=`translateY(${(1-eo((t-T.rev-.5)/.5))*40}px)`;
+ const cap=t<T.rev?'⏱️ جاوب فالكومنتير بالحرف 👇':'الجواب الصحيح : '+'ABCD'[P.bonne];
+ $('cap').innerHTML=t>1.6&&t<T.end?`<span>${cap}</span>`:'';
+ $('end').style.opacity=eo((t-T.end)/.5);}
+</script></body></html>

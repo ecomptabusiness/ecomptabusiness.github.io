@@ -1,0 +1,42 @@
+{
+ "regles": "Un post TikTok par jour à 20:00 (heure du Maroc) sur @excel.pro.max. Format quiz vidéo (gen_tiktok.py). Alterner Excel et TVA/comptabilité marocaine. 1 vidéo sur 4 avec promo:true (carte finale eCompta TVA). Ne jamais répéter un sujet de 'publies'. Pas de nom personnel, pas de vrais noms de sociétés.",
+ "file_attente": [],
+ "publies": [
+  {
+   "date": "2026-12-22",
+   "type": "ASTUCE",
+   "sujet": "Calculer HT et TVA depuis TTC (=B2/1,2 ; =B2-C2)",
+   "fichier": "tiktok/tiktok_astuce_1.mp4"
+  },
+  {
+   "date": "2026-12-23",
+   "type": "QUIZ",
+   "sujet": "SOMME.SI pour totaliser un fournisseur",
+   "fichier": "tiktok/2026-12-23_tk.mp4"
+  },
+  {
+   "date": "2026-12-24",
+   "type": "ASTUCE",
+   "sujet": "Détecter les factures en double (NB.SI.ENS)",
+   "fichier": "tiktok/tiktok_astuce_2.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "QUIZ",
+   "sujet": "TVA d'une facture de 1 200 DH TTC à 20 %",
+   "fichier": "tiktok/2026-12-25_tk.mp4"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "QUIZ",
+   "sujet": "Figer les volets (ligne de titres)",
+   "fichier": "tiktok/2026-12-26_tk.mp4"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "PROMO",
+   "sujet": "Vidéo explicative eCompta TVA (offre 399 DH)",
+   "fichier": "tiktok/tiktok_demo_ecompta.mp4"
+  }
+ ]
+}
