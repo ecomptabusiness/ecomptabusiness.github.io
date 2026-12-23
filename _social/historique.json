@@ -205,6 +205,21 @@
    "date": "2026-12-23",
    "type": "CARROUSEL",
    "sujet": "Fin d'exercice : les 6 étapes de la clôture (révision, inventaire, états de synthèse, déclarations, contrôle, clôture et à-nouveaux) — demandé par l'utilisateur, publié à 16h"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "ASTUCE",
+   "sujet": "Excel : ventiler les ventes par taux de TVA avec SOMME.SI (colonne taux, base HT par taux, ARRONDI, contrôle SOMME)"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "CARROUSEL",
+   "sujet": "Cas pratique : calcul de l'IS 2026 (résultat fiscal 580 000, IS 20 % vs CM 0,25 %, acomptes 96 000, reliquat 20 000 avant 31/3/2027, acomptes 2027 29 000, écritures 6701/4453/3453)"
+  },
+  {
+   "date": "2026-12-25",
+   "type": "QUIZ",
+   "sujet": "Compte PCM du capital social (1111)"
   }
  ]
 }
