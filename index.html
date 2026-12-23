@@ -71,7 +71,7 @@ a{color:inherit}img{max-width:100%;height:auto;display:block}
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#"><i>e</i>eCompta Business</a>
-  <nav aria-label="Menu"><a href="#fonctions">Fonctionnalités</a><a href="#produits">Logiciels</a><a href="#tarifs">Tarifs</a><a href="#faq">Questions</a><a href="/blog/">Blog</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Menu"><a href="#fonctions">Fonctionnalités</a><a href="#produits">Logiciels</a><a href="#tarifs">Tarifs</a><a href="#cabinet">Cabinet</a><a href="#faq">Questions</a><a href="/blog/">Blog</a><a href="#contact">Contact</a></nav>
   <a class="btn p" href="#tarifs">Offre 399 DH</a>
 </div></header>
 <div class="promo-bar promo"><b>Offre de fin d'année</b> : licence à vie eCompta TVA à <b>399 DH</b> au lieu de <s>949 DH</s>, jusqu'au 31 décembre · <span id="cd"></span> <a href="https://wa.me/212719988806?text=Bonjour%2C%20je%20veux%20profiter%20de%20l%27offre%20eCompta%20TVA%20%C3%A0%20vie%20%C3%A0%20399%20DH" target="_blank" rel="noopener">Profiter de l'offre</a></div>
@@ -219,8 +219,44 @@ tr:last-child td{border-bottom:0}
     <div class="pr top"><span class="badge promo">Offre jusqu'au 31/12</span><span class="badge normal" hidden>Le plus avantageux</span><h3>Licence à vie</h3><div class="m promo"><s class="old">949</s> 399 <small>DH</small></div><div class="m normal" hidden>949 <small>DH</small></div><ul><li>Toutes les fonctions du logiciel</li><li>Sociétés illimitées sur un PC</li><li><b>Payée une seule fois, sans renouvellement</b></li><li>Mises à jour incluses</li><li>Assistance par WhatsApp</li><li>Moins cher que la licence 1 an</li></ul><a class="btn p" href="https://wa.me/212719988806?text=Bonjour%2C%20je%20veux%20profiter%20de%20l%27offre%20eCompta%20TVA%20%C3%A0%20vie%20%C3%A0%20399%20DH" target="_blank" rel="noopener">Profiter de l'offre</a></div>
     <div class="pr"><h3>Application Excel</h3><div class="m">250 <small>DH</small></div><ul><li>Une société, toutes les années</li><li>Déclaration, EDI, écritures</li><li>Vidéo de prise en main</li></ul><a class="btn" href="#contact">Commander</a></div>
   </div>
-  <p class="note">Licence 1 an : à l'échéance, le logiciel se bloque jusqu'au renouvellement, mais vos sociétés et vos saisies restent conservées sur votre PC. Cabinet avec plusieurs postes : <a href="#contact">contactez-nous</a>.</p>
+  <p class="note">Licence 1 an : à l'échéance, le logiciel se bloque jusqu'au renouvellement, mais vos sociétés et vos saisies restent conservées sur votre PC. Cabinet avec plusieurs postes et un serveur : voir <a href="#cabinet">eCompta TVA Cabinet</a>.</p>
   <p class="note">La licence est liée à un ordinateur. Paiement par virement bancaire ; un reçu de paiement vous est remis.</p>
+</div></section>
+
+<style>
+.cab{background:var(--band)}
+.cab h2{font-size:clamp(30px,4vw,44px)}
+.cab .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px 48px;align-items:center;margin-top:26px}
+.cab .lst{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cab .lst li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.cab .lst li i{width:40px;height:40px;border-radius:10px;background:#e8f0ff;display:grid;place-items:center;font-style:normal;font-size:20px}
+.cab .lst b{display:block}
+.cab .lst span{color:var(--soft);font-size:15px}
+.cab .px{margin-top:22px;background:var(--card);border:1.5px solid var(--blue);border-radius:16px;padding:20px 22px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.cab .px p{margin:0;color:var(--soft)}
+.cab .px b{color:var(--ink,#0f1d47)}
+.cab video{width:100%;border-radius:14px;box-shadow:0 24px 60px rgba(4,10,35,.25);background:#0a1740}
+.cab .liens{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:860px){.cab .g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cab" id="cabinet"><div class="wrap">
+  <h2>eCompta TVA Cabinet : plusieurs postes, un serveur</h2>
+  <p class="sub" style="color:var(--soft);max-width:720px;margin:10px 0 0">Pour les fiduciaires et cabinets d'expertise comptable : toutes les sociétés du cabinet sur le serveur, et chaque collaborateur travaille sur ses dossiers depuis son poste.</p>
+  <div class="g2">
+    <ul class="lst">
+      <li><i>📂</i><div><b>Dossiers centralisés sur le serveur</b><span>Toutes les sociétés et déclarations au même endroit, pour tous les postes.</span></div></li>
+      <li><i>👥</i><div><b>Un compte par collaborateur</b><span>Identifiant et mot de passe. L'administrateur attribue à chacun ses sociétés : il ne voit que les siennes.</span></div></li>
+      <li><i>🔒</i><div><b>Pas de conflit</b><span>Une société ouverte par un collègue s'affiche en lecture seule, puis se débloque toute seule.</span></div></li>
+      <li><i>📊</i><div><b>Vue de tout le cabinet</b><span>L'administrateur suit l'état de chaque déclaration (prête, déposée, en retard) et qui est sur quel dossier.</span></div></li>
+      <li><i>📈</i><div><b>Sociétés illimitées</b><span>100, 200 sociétés et plus, avec un affichage rapide.</span></div></li>
+      <li><i>⚙️</i><div><b>Installation simple</b><span>Un dossier partagé sur le serveur et le logiciel sur chaque poste. Guide et assistance à distance fournis.</span></div></li>
+    </ul>
+    <div>
+      <video controls preload="none" poster="cabinet/poster.jpg"><source src="cabinet/installation-serveur.mp4" type="video/mp4"></video>
+      <div class="liens"><a class="btn" href="cabinet/guide-installation-cabinet.pdf" target="_blank" rel="noopener">📄 Guide d'installation (PDF)</a></div>
+    </div>
+  </div>
+  <div class="px"><p><b>Même prix par poste que la licence normale</b> (1 an ou à vie). Le serveur n'est pas compté. <b>Remise à partir de 3 postes.</b></p><a class="btn p" href="https://wa.me/212719988806?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20eCompta%20TVA%20Cabinet%20(nombre%20de%20postes%20%3A%20)" target="_blank" rel="noopener">Demander un devis sur WhatsApp</a></div>
 </div></section>
 
 <style>
