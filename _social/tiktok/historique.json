@@ -49,6 +49,12 @@
       "type": "QUIZ",
       "sujet": "Périodicité TVA : mensuel si CA taxable N-1 ≥ 1 000 000 DH",
       "fichier": "tiktok/2026-12-29_tk.mp4"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "QUIZ",
+      "sujet": "Référence absolue $B$1 (touche F4)",
+      "fichier": "tiktok/2026-12-30_tk.mp4"
     }
   ]
 }
