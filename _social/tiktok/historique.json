@@ -55,6 +55,12 @@
       "type": "QUIZ",
       "sujet": "Référence absolue $B$1 (touche F4)",
       "fichier": "tiktok/2026-12-30_tk.mp4"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "PROMO",
+      "sujet": "Délai TVA mensuelle télédéclarée : avant la fin du mois suivant (novembre → 31 décembre)",
+      "fichier": "tiktok/2026-12-31_tk.mp4"
     }
   ]
 }
