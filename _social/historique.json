@@ -220,6 +220,21 @@
    "date": "2026-12-25",
    "type": "QUIZ",
    "sujet": "Compte PCM du capital social (1111)"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "FICHE",
+   "sujet": "Écriture d'une facture de vente (3421 TTC / 7111 HT / 4455 TVA facturée, encaissement 5141/3421)"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "REEL",
+   "sujet": "Reel : remise ou escompte ? (RRR sur facture non enregistrés = net commercial ; escompte toujours enregistré 6386/7386 ; exemple 10 000, remise 10 %, escompte 2 %, TVA 1 764, TTC 10 584)"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "QUIZ",
+   "sujet": "Compte PCM du matériel de transport (2340)"
   }
  ]
 }
