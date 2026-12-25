@@ -61,6 +61,12 @@
       "type": "PROMO",
       "sujet": "Délai TVA mensuelle télédéclarée : avant la fin du mois suivant (novembre → 31 décembre)",
       "fichier": "tiktok/2026-12-31_tk.mp4"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "QUIZ",
+      "sujet": "Raccourci Ctrl+; pour insérer la date du jour",
+      "fichier": "tiktok/2027-01-01_tk.mp4"
     }
   ]
 }
