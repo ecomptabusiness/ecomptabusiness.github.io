@@ -235,6 +235,21 @@
    "date": "2026-12-26",
    "type": "QUIZ",
    "sujet": "Compte PCM du matériel de transport (2340)"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "RECAP",
+   "sujet": "Récap de la semaine 21-26/12 : clôture (stocks, PV caisse, lettrage, FNP/FAE), immobilisations (2355, 20 %, cession 6513/7513), ventes (3421/7111/4455, remise, escompte 6386/7386), échéances (salaires 1/3/2027, IS 31/3/2027), réponses quiz"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "ASTUCE",
+   "sujet": "Excel : contrôler les ICE des tiers (format texte, NBCAR=15, ESTNUM, doublons NB.SI)"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "QUIZ",
+   "sujet": "Compte PCM des dotations aux amortissements des immobilisations corporelles (6193)"
   }
  ]
 }
