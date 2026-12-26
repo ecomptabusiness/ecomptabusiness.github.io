@@ -67,6 +67,12 @@
       "type": "QUIZ",
       "sujet": "Raccourci Ctrl+; pour insérer la date du jour",
       "fichier": "tiktok/2027-01-01_tk.mp4"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "QUIZ",
+      "sujet": "Compte PCM de la TVA facturée sur ventes (4455)",
+      "fichier": "tiktok/2027-01-02_tk.mp4"
     }
   ]
 }
