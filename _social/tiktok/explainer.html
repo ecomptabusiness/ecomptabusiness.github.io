@@ -60,7 +60,7 @@ function show(i){const s=S[i]; cur=i;
  const sb=(s.sous?$('su').getBoundingClientRect().bottom:tb+30); $('ic').style.top=(sb+40)+'px';
  const ib=sb+40+330; $('its').style.top=(ib+50)+'px';
  const itb=ib+50+$('its').offsetHeight; const capTop=Math.max(1400,itb+70); $('cap').style.top=capTop+'px';
- const ct=$('ct'); ct.style.fontSize=''; let fs=46; while(capTop+$('cap').offsetHeight>1815&&fs>34){fs-=1; ct.style.fontSize=fs+'px';}
+ const ct=$('ct'); ct.style.fontSize=''; let fs=46; while(capTop+$('cap').offsetHeight>1775&&fs>32){fs-=1; ct.style.fontSize=fs+'px';}
  const cb=capTop+$('cap').offsetHeight; if(cb>1830) throw new Error(`TROP LONG étape ${i+1} (${Math.round(cb)})`);
 }
 function render(t){let i=S.findIndex(s=>t<s.t0+s.d); if(i<0)i=S.length-1; const s=S[i]; if(i!=cur) show(i);
