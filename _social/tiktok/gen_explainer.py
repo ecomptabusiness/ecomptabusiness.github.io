@@ -3,6 +3,7 @@ Format inspiré des vidéos éducatives : barre du haut (étape n/N + minuteur),
 sous-titre « karaoké » mot par mot avec barre de progression. Pas de voix off.
 Usage : python3 gen_explainer.py contenu.json dossier_sortie [--stills] [--voix]
 --voix : voix off darija + français (voix.py, edge-tts) ; durée de chaque étape = durée de la voix + 1,3 s, musique à 10 %.
+--audio voix.mp3 --mots mots.json : voix ElevenLabs (VOIX RETENUE : Houssam, NMWQDQipWXm8HlCLKapi, eleven_v4) ; sous-titre = champ "voix", calé au mot près.
 Champ optionnel par étape : "voix" = texte à lire s'il doit différer du sous-titre (ex. chiffres écrits en toutes lettres).
 contenu.json = liste de vidéos :
  {"id": "2027-01-03_tk", "steps": [
@@ -33,17 +34,37 @@ async def one(b, p, out, stills):
     ff.stdin.close(); ff.wait(); await pg.close()
     subprocess.run(['python3', os.path.join(HERE, 'music.py'), str(dur), ','.join(str(round(h, 2)) for h in T['hits'])], cwd=out, check=True)
     mus = os.path.join(out, 'music.wav'); aud = mus
-    if p.get('_voix'):
+    if p.get('_audio'):
+        import numpy as np, soundfile as sf
+        m, sr = sf.read(mus); x, _ = sf.read(p['_audio']); v = np.zeros(len(m)); a = int(LEAD * sr); b = min(len(v), a + len(x)); v[a:b] = x[:b-a]
+        mix = m * 0.10 + (v / max(1e-6, np.abs(v).max()) * 0.9)[:, None]
+        aud = os.path.join(out, 'mix.wav'); sf.write(aud, np.clip(mix, -1, 1).astype(np.float32), sr)
+    elif p.get('_voix'):
         import numpy as np, soundfile as sf
         m, sr = sf.read(mus); v = np.zeros(len(m)); starts = [0] + T['hits']
         for k, w in enumerate(p['_voix']):
             x, _ = sf.read(w); a = int((starts[k] + 0.5) * sr); b = min(len(v), a + len(x)); v[a:b] += x[:b-a]
         mix = m * 0.10 + (v / max(1e-6, np.abs(v).max()) * 0.9)[:, None]
         aud = os.path.join(out, 'mix.wav'); sf.write(aud, np.clip(mix, -1, 1).astype(np.float32), sr)
-    vol = '1.0' if p.get('_voix') else '0.18'
+    vol = '1.0' if p.get('_voix') or p.get('_audio') else '0.18'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', aud, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'volume=' + vol, '-c:a', 'aac', '-b:a', '160k', '-shortest', base + '.mp4'], check=True)
     os.remove(tmp); os.remove(mus)
     if aud != mus: os.remove(aud)
+LEAD = 0.5
+def prepare_audio(p, audio, mots, out):
+    """Audio ElevenLabs d'un seul bloc + liste words [{text,start,end}] : cale étapes et sous-titres sur la voix.
+    Le texte envoyé à ElevenLabs = les champs "voix" des étapes, séparés par une ligne vide."""
+    W = json.load(open(mots)); W = [w for w in W if w.get('type', 'word') == 'word']; i = 0; G = []
+    for s in p['steps']:
+        n = len(s['voix'].split()); g = W[i:i+n]; i += n
+        assert [x['text'] for x in g] == s['voix'].split(), ('mots décalés', s['label'], [x['text'] for x in g]); G.append(g)
+    assert i == len(W), ('mots en trop', len(W) - i)
+    wav = os.path.join(out, 'voix_v00.wav'); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', audio, '-ac', '1', '-ar', '44100', wav], check=True)
+    t0 = [0.0] + [max(G[k-1][-1]['end'], G[k][0]['start'] - 0.3) + LEAD for k in range(1, len(G))]; t0.append(G[-1][-1]['end'] + LEAD + 1.6)
+    for k, s in enumerate(p['steps']):
+        s['duree'] = t0[k+1] - t0[k]; s['texte'] = s['voix']
+        s['mots'] = [round(w['start'] + LEAD - t0[k], 3) for w in G[k]]; s['fin'] = G[k][-1]['end'] + LEAD - t0[k]
+    p['_audio'] = wav; print('voix ElevenLabs', round(t0[-1], 1), 's')
 def prepare_voix(data, out):
     sys.path.insert(0, HERE); import voix
     for p in data:
@@ -60,5 +81,6 @@ async def main(data):
         for p in data: await one(b, p, out, stills); print('ok', p['id'])
         await b.close()
 data = json.load(open(sys.argv[1])); os.makedirs(sys.argv[2], exist_ok=True)
-if '--voix' in sys.argv: prepare_voix(data, sys.argv[2])
+if '--audio' in sys.argv: prepare_audio(data[0], sys.argv[sys.argv.index('--audio') + 1], sys.argv[sys.argv.index('--mots') + 1], sys.argv[2])
+elif '--voix' in sys.argv: prepare_voix(data, sys.argv[2])
 asyncio.run(main(data))
