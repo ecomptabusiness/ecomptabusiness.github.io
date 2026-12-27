@@ -26,7 +26,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Cairo,sans-serif;bac
 .it.on{background:#14201a;border-color:#14201a;color:#fff}.it.on .m{color:#ffd23f}.it.x.on .m{color:#ff7b7b}
 .cap{position:absolute;left:40px;right:40px;top:1440px;min-height:300px;background:#14201a;border-radius:40px;padding:80px 44px 54px;color:#fff;direction:rtl;text-align:center;font:800 46px/1.55 Cairo}
 .cap .ci{position:absolute;top:-38px;left:50%;margin-left:-40px;width:80px;height:80px;border-radius:50%;background:#107c41;display:flex;align-items:center;justify-content:center;font-size:40px;border:6px solid #f6f8f5}
-.cap .w{opacity:.28}.cap .w.s{opacity:1}.cap .w.c{background:#ffd23f;color:#14201a;border-radius:10px;padding:0 8px;opacity:1}
+.cap .w{opacity:.28}.cap .w.s{opacity:1}.cap .w.c{background:#ffd23f;color:#14201a;border-radius:8px;box-shadow:0 0 0 5px #ffd23f;opacity:1}
 .cap .pb{position:absolute;left:44px;right:44px;bottom:24px;height:10px;border-radius:5px;background:rgba(255,255,255,.12)}
 .cap .pb i{position:absolute;right:0;top:0;bottom:0;border-radius:5px;background:#107c41}
 .f{direction:ltr;unicode-bidi:isolate;display:inline-block}
@@ -60,7 +60,7 @@ function show(i){const s=S[i]; cur=i;
  const sb=(s.sous?$('su').getBoundingClientRect().bottom:tb+30); $('ic').style.top=(sb+40)+'px';
  const ib=sb+40+330; $('its').style.top=(ib+50)+'px';
  const itb=ib+50+$('its').offsetHeight; const capTop=Math.max(1400,itb+70); $('cap').style.top=capTop+'px';
- const ct=$('ct'); ct.style.fontSize=''; let fs=46; while(capTop+$('cap').offsetHeight>1775&&fs>32){fs-=1; ct.style.fontSize=fs+'px';}
+ const ct=$('ct'); ct.style.fontSize=''; let fs=46; while(capTop+$('cap').offsetHeight>1765&&fs>32){fs-=1; ct.style.fontSize=fs+'px';}
  const cb=capTop+$('cap').offsetHeight; if(cb>1830) throw new Error(`TROP LONG étape ${i+1} (${Math.round(cb)})`);
 }
 function render(t){let i=S.findIndex(s=>t<s.t0+s.d); if(i<0)i=S.length-1; const s=S[i]; if(i!=cur) show(i);

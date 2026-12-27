@@ -20,6 +20,8 @@ async def one(b, p, out, stills):
     pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
     await pg.goto('file://' + HERE + '/explainer.html'); await pg.evaluate('document.fonts.ready')
     T = await pg.evaluate('p=>setup(p)', p); await pg.wait_for_timeout(200)
+    # premier affichage à blanc : charge les polices avant de mesurer la mise en page
+    await pg.evaluate('render(0)'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200); await pg.evaluate('cur=-1')
     base = os.path.join(out, p['id']); dur = T['dur']
     starts = [0] + T['hits']
     if stills:
