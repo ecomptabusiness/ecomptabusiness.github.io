@@ -43,7 +43,7 @@
       "type": "EXPLICATION",
       "sujet": "RAS TVA : qui l'applique, seuils 500/350/200 MDH, 75 % avec attestation / 100 % sans, attestation 90 jours (LF 2027), exemple 100 000 HT → 105 000 DH reçus",
       "fichier": "tiktok/2026-12-28_ex.mp4",
-      "voix": true
+      "voix": false
     }
   ]
 }
