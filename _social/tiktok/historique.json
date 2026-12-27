@@ -1,5 +1,5 @@
 {
-  "regles": "Un post TikTok par jour à 20:00 (heure du Maroc) sur @excel.pro.max. Format quiz vidéo (gen_tiktok.py). Alterner Excel et TVA/comptabilité marocaine. 1 vidéo sur 4 avec promo:true (carte finale eCompta TVA). Ne jamais répéter un sujet de 'publies'. Pas de nom personnel, pas de vrais noms de sociétés.",
+  "regles": "Un post TikTok par jour à 20:00 (heure du Maroc) sur @excel.pro.max. Depuis le 27/12/2026 : format EXPLICATION pas à pas (gen_explainer.py, modèle explainer.html, 10-13 étapes, ~80-105 s), plus de quiz. Contenu hadef : fiscalité et comptabilité marocaines pratiques (TVA, RAS, IS/IR, taxe professionnelle, délais, écritures PCM) et parfois Excel pour comptables. 1 vidéo sur 4 environ : dernière étape = carte eCompta TVA (promo). Ne jamais répéter un sujet de 'publies'. Pas de nom personnel, pas de vrais noms de sociétés.",
   "file_attente": [],
   "publies": [
     {
@@ -40,39 +40,9 @@
     },
     {
       "date": "2026-12-28",
-      "type": "QUIZ",
-      "sujet": "SIERREUR pour masquer #N/A de RECHERCHEV",
-      "fichier": "tiktok/2026-12-28_tk.mp4"
-    },
-    {
-      "date": "2026-12-29",
-      "type": "QUIZ",
-      "sujet": "Périodicité TVA : mensuel si CA taxable N-1 ≥ 1 000 000 DH",
-      "fichier": "tiktok/2026-12-29_tk.mp4"
-    },
-    {
-      "date": "2026-12-30",
-      "type": "QUIZ",
-      "sujet": "Référence absolue $B$1 (touche F4)",
-      "fichier": "tiktok/2026-12-30_tk.mp4"
-    },
-    {
-      "date": "2026-12-31",
-      "type": "PROMO",
-      "sujet": "Délai TVA mensuelle télédéclarée : avant la fin du mois suivant (novembre → 31 décembre)",
-      "fichier": "tiktok/2026-12-31_tk.mp4"
-    },
-    {
-      "date": "2027-01-01",
-      "type": "QUIZ",
-      "sujet": "Raccourci Ctrl+; pour insérer la date du jour",
-      "fichier": "tiktok/2027-01-01_tk.mp4"
-    },
-    {
-      "date": "2027-01-02",
-      "type": "QUIZ",
-      "sujet": "Compte PCM de la TVA facturée sur ventes (4455)",
-      "fichier": "tiktok/2027-01-02_tk.mp4"
+      "type": "EXPLICATION",
+      "sujet": "RAS TVA : qui l'applique, seuils 500/350/200 MDH, 75 % avec attestation / 100 % sans, attestation 90 jours (LF 2027), exemple 100 000 HT → 105 000 DH reçus",
+      "fichier": "tiktok/2026-12-28_ex.mp4"
     }
   ]
 }

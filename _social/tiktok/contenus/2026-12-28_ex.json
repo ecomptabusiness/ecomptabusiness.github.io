@@ -1,0 +1,157 @@
+[
+ {
+  "id": "2026-12-28_ex",
+  "steps": [
+   {
+    "label": "السؤال",
+    "titre": "شنو هي <span class='f'>RAS TVA</span> ؟",
+    "sous": "علاش الكليان خلصك أقل من <span class='f'>TTC</span> ؟",
+    "icone": "❓",
+    "ton": "k",
+    "items": [
+     "✓ شنو هي؟|🤔",
+     "✓ شكون كيطبقها؟|🏢",
+     "✓ مثال بالأرقام|🧮"
+    ],
+    "texte": "عطيتي فاتورة ل شركة كبيرة و خلصاتك <b>أقل من TTC</b>؟ ماشي غلط، هادي هي <b>RAS TVA</b>. تبع معايا."
+   },
+   {
+    "label": "التعريف",
+    "titre": "Retenue à la source",
+    "sous": "على TVA",
+    "icone": "✂️",
+    "items": [
+     "✓ الكليان كيقطع جزء من TVA|✂️",
+     "✓ و كيخلصو للدولة نيشان|🏛️"
+    ],
+    "texte": "الكليان كيقطع جزء من <b>TVA</b> اللي فالفاتورة، و ما كيعطيهش ليك، كيخلصو هو <b>للدولة</b> فبلاصتك."
+   },
+   {
+    "label": "شكون",
+    "titre": "شكون كيطبقها؟",
+    "sous": "على الخدمات اللي كيشريو",
+    "icone": "🏢",
+    "items": [
+     "✓ الإدارة و المؤسسات العمومية|🏛️",
+     "✓ Banques و Assurances|🏦",
+     "✓ Grandes entreprises|🏭"
+    ],
+    "texte": "كيطبقوها <b>الإدارات</b> و المؤسسات العمومية، <b>البنوك</b> و شركات التأمين، و <b>الشركات الكبيرة</b>."
+   },
+   {
+    "label": "الشركات الكبيرة",
+    "titre": "شنو هي شركة كبيرة؟",
+    "sous": "Chiffre d'affaires HT ديال آخر سنة",
+    "icone": "📅",
+    "items": [
+     "✓ 500 MDH · 1/7/2026|1️⃣",
+     "✓ 350 MDH · 1/1/2027|2️⃣",
+     "✓ 200 MDH · 1/1/2028|3️⃣"
+    ],
+    "texte": "الحد كينقص بالتدريج : <span class='f'>500 MDH</span> من يوليوز 2026، <span class='f'>350 MDH</span> من يناير 2027، و <span class='f'>200 MDH</span> من 2028."
+   },
+   {
+    "label": "المهم",
+    "titre": "2027 كتهمك",
+    "sous": "شركات جداد دخلو فالنظام",
+    "icone": "⚠️",
+    "ton": "r",
+    "items": [
+     "✓ من 1 يناير 2027|📌",
+     "✓ CA ≥ 350 MDH|🏭"
+    ],
+    "texte": "يعني من <b>1 يناير 2027</b>، كاع الشركات اللي <b>chiffre d'affaires</b> ديالها وصل <span class='f'>350 MDH</span> ولات معنية."
+   },
+   {
+    "label": "النسبة",
+    "titre": "75% ديال TVA",
+    "sous": "إلا عندك Attestation de régularité fiscale",
+    "icone": "%",
+    "items": [
+     "✓ مع Attestation : 75%|📄"
+    ],
+    "texte": "إلا كانت عندك <b>Attestation de régularité fiscale</b> صالحة، الكليان كيقطع <span class='f'>75%</span> من TVA."
+   },
+   {
+    "label": "بلا Attestation",
+    "titre": "100% ديال TVA",
+    "sous": "إلا ما عندكش Attestation",
+    "icone": "🚫",
+    "ton": "r",
+    "items": [
+     "✓ مع Attestation : 75%|📄",
+     "✗ بلا Attestation : 100%|❌"
+    ],
+    "texte": "و إلا ما عندكش <b>Attestation</b>، كيقطع <span class='f'>100%</span> ديال TVA. يعني TVA كاملة ما كتوصلكش."
+   },
+   {
+    "label": "جديد 2027",
+    "titre": "Attestation : 90 يوم",
+    "sous": "Loi de finances 2027",
+    "icone": "⏳",
+    "ton": "k",
+    "items": [
+     "✗ قبل : 6 شهور|🗓️",
+     "✓ دابا : 90 يوم|⏱️"
+    ],
+    "texte": "و رد بالك، مع <b>Loi de finances 2027</b> مدة صلاحية Attestation ولات <span class='f'>90 يوم</span> بلاصة 6 شهور."
+   },
+   {
+    "label": "مثال",
+    "titre": "فاتورة ديال خدمة",
+    "sous": "لشركة كبيرة، عندك Attestation",
+    "icone": "🧾",
+    "items": [
+     "✓ HT : 100 000 DH|💵",
+     "✓ TVA 20% : 20 000 DH|➕",
+     "✓ TTC : 120 000 DH|🧾"
+    ],
+    "texte": "مثال : خدمة ب <span class='f'>100 000 DH HT</span>، TVA ديالها <span class='f'>20 000 DH</span>، يعني TTC <span class='f'>120 000 DH</span>."
+   },
+   {
+    "label": "الحساب",
+    "titre": "15 000 DH",
+    "sous": "اللي كيقطع الكليان",
+    "icone": "🧮",
+    "items": [
+     "✓ 20 000 × 75%|✖️",
+     "✓ = 15 000 DH|✅"
+    ],
+    "texte": "الكليان كيحسب <span class='f'>20 000 × 75% = 15 000 DH</span>، و كيخلصهم للدولة فالشهر الموالي."
+   },
+   {
+    "label": "شحال توصلك",
+    "titre": "105 000 DH",
+    "sous": "بلاصة <span class='f'>120 000 DH</span>",
+    "icone": "💰",
+    "items": [
+     "✓ 120 000 − 15 000|➖",
+     "✓ = 105 000 DH|✅"
+    ],
+    "texte": "يعني نتا كتوصلك <span class='f'>105 000 DH</span>، ماشي <span class='f'>120 000 DH</span>. و الفرق ماشي ضايع."
+   },
+   {
+    "label": "الخلاصة",
+    "titre": "الفلوس ماشي ضايعة",
+    "sous": "كتنقص من TVA ديالك",
+    "icone": "✅",
+    "items": [
+     "✓ كتنقص من TVA due|📉",
+     "✓ خاصك تتبعها فالتصريح|📋"
+    ],
+    "texte": "الـ<span class='f'>15 000 DH</span> اللي تقطعات كتنقصها من <b>TVA due</b> فالتصريح ديالك. غير تبعها مزيان."
+   },
+   {
+    "label": "تابعنا",
+    "titre": "تابع الصفحة",
+    "sous": "Fiscalité · Comptabilité · Excel",
+    "icone": "🔔",
+    "ton": "k",
+    "items": [
+     "✓ معلومة مفيدة كل نهار|💡"
+    ],
+    "texte": "إلا عجباتك المعلومة، <b>تابع الصفحة</b> و پارتاجيها مع صحابك المحاسبين."
+   }
+  ]
+ }
+]
