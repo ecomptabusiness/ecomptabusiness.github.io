@@ -30,7 +30,7 @@ async def one(b, p, out, stills):
         await pg.evaluate(f'render({f/30})'); ff.stdin.write(await pg.screenshot(type='jpeg', quality=88))
     ff.stdin.close(); ff.wait(); await pg.close()
     subprocess.run(['python3', os.path.join(HERE, 'music.py'), str(dur), ','.join(str(round(h, 2)) for h in T['hits'])], cwd=out, check=True)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', os.path.join(out, 'music.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'volume=0.5', '-c:a', 'aac', '-b:a', '160k', '-shortest', base + '.mp4'], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', os.path.join(out, 'music.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'volume=0.18', '-c:a', 'aac', '-b:a', '160k', '-shortest', base + '.mp4'], check=True)
     os.remove(tmp); os.remove(os.path.join(out, 'music.wav'))
 async def main():
     from playwright.async_api import async_playwright
