@@ -1,0 +1,77 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Cairo;font-weight:800;src:url(fonts/cairo-arabic-800-normal.woff2)}
+@font-face{font-family:Cairo;font-weight:800;src:url(fonts/cairo-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:Cairo;font-weight:700;src:url(fonts/cairo-arabic-700-normal.woff2)}
+@font-face{font-family:Cairo;font-weight:700;src:url(fonts/cairo-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Cairo,sans-serif;background:#f6f8f5;color:#14201a;position:relative}
+.top{position:absolute;top:80px;left:50px;right:50px;height:104px;border-radius:52px;background:#14201a;display:flex;align-items:center;justify-content:space-between;padding:0 34px;color:#fff}
+.top .br{display:flex;align-items:center;gap:16px;font:800 34px Cairo;letter-spacing:1px}
+.top .lg{width:66px;height:66px;border-radius:50%;background:#107c41;display:flex;align-items:center;justify-content:center;font:800 34px Cairo}
+.top .chip{background:#107c41;border-radius:40px;padding:4px 30px;font:800 34px Cairo;direction:rtl;white-space:nowrap}
+.top .tm{font:800 40px Cairo;color:#ffd23f;min-width:100px;text-align:right}
+.stage{position:absolute;top:0;left:0;right:0;bottom:0}
+.ti{position:absolute;top:235px;left:50px;right:50px;text-align:center;font:800 78px/1.25 Cairo;direction:rtl;unicode-bidi:plaintext}
+.ul{position:absolute;left:50%;width:150px;height:9px;border-radius:5px;background:#107c41;transform:translateX(-50%)}
+.su{position:absolute;left:50px;right:50px;text-align:center;font:700 42px/1.3 Cairo;color:#6b7a70;direction:rtl;unicode-bidi:plaintext}
+.ic{position:absolute;left:50%;width:330px;height:330px;margin-left:-165px;border-radius:50%;border:5px dashed #e8a33d;background:radial-gradient(circle,#fff4dd 0,#f6f8f5 70%);display:flex;align-items:center;justify-content:center}
+.ic div{width:200px;height:200px;border-radius:50px;background:#107c41;display:flex;align-items:center;justify-content:center;font-size:110px;box-shadow:0 18px 40px rgba(16,124,65,.35)}
+.ic.k div{background:#14201a}.ic.r div{background:#d64545}
+.its{position:absolute;left:50px;right:50px;display:flex;flex-direction:column;gap:22px}
+.it{display:flex;align-items:center;gap:24px;background:#fff;border:3px solid #e3e8e4;border-radius:28px;height:118px;padding:0 26px;direction:rtl;box-shadow:0 8px 20px rgba(0,0,0,.05)}
+.it .e{flex:none;width:80px;height:80px;border-radius:22px;background:#107c41;display:flex;align-items:center;justify-content:center;font-size:44px}
+.it .t{flex:1;text-align:center;font:800 46px/1.2 Cairo;unicode-bidi:plaintext}
+.it .m{flex:none;width:60px;text-align:center;font:800 50px Cairo;color:#107c41}
+.it.x .m{color:#d64545}.it.x .e{background:#d64545}
+.it.on{background:#14201a;border-color:#14201a;color:#fff}.it.on .m{color:#ffd23f}.it.x.on .m{color:#ff7b7b}
+.cap{position:absolute;left:40px;right:40px;top:1440px;min-height:300px;background:#14201a;border-radius:40px;padding:80px 44px 54px;color:#fff;direction:rtl;text-align:center;font:800 46px/1.55 Cairo}
+.cap .ci{position:absolute;top:-38px;left:50%;margin-left:-40px;width:80px;height:80px;border-radius:50%;background:#107c41;display:flex;align-items:center;justify-content:center;font-size:40px;border:6px solid #f6f8f5}
+.cap .w{opacity:.28}.cap .w.s{opacity:1}.cap .w.c{background:#ffd23f;color:#14201a;border-radius:10px;padding:0 8px;opacity:1}
+.cap .pb{position:absolute;left:44px;right:44px;bottom:24px;height:10px;border-radius:5px;background:rgba(255,255,255,.12)}
+.cap .pb i{position:absolute;right:0;top:0;bottom:0;border-radius:5px;background:#107c41}
+.f{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.cap .f{color:#ffd23f}.cap .w.c .f{color:#14201a}
+.ft{position:absolute;bottom:70px;left:0;right:0;text-align:center;font:800 32px Cairo;color:#9aa69e;letter-spacing:2px}
+</style></head><body>
+<div class="top"><div class="tm" id="tm">1:30</div><div class="chip" id="chip"></div><div class="br">EXCEL PRO<div class="lg">X</div></div></div>
+<div class="stage" id="st"><div class="ti" id="ti"></div><div class="ul" id="ul"></div><div class="su" id="su"></div>
+<div class="ic" id="ic"><div id="ice"></div></div><div class="its" id="its"></div></div>
+<div class="cap" id="cap"><div class="ci" id="ci"></div><div id="ct"></div><div class="pb"><i id="pb"></i></div></div>
+<div class="ft">EXCEL PRO · ecompta.pro</div>
+<script>
+const E=x=>Math.max(0,Math.min(1,x)), eo=x=>1-Math.pow(1-E(x),3);
+const $=id=>document.getElementById(id);
+let S=[], DUR=0, cur=-1;
+function setup(p){let t=0; S=p.steps.map((s,i)=>{const w=s.texte.replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length;
+  const d=s.duree||Math.max(5.5, 1.4+w*0.36+ (s.items||[]).length*0.4); const o={...s,t0:t,d,i}; t+=d; return o;}); DUR=t;
+ return {dur:DUR, hits:S.map(s=>s.t0).filter(x=>x>0)};}
+function show(i){const s=S[i]; cur=i;
+ $('chip').textContent=`${i+1}/${S.length} · ${s.label}`;
+ $('ti').innerHTML=s.titre; $('su').innerHTML=s.sous||'';
+ $('ice').textContent=s.icone||'💡'; $('ic').className='ic'+(s.ton=='k'?' k':s.ton=='r'?' r':'');
+ $('its').innerHTML=(s.items||[]).map(it=>{const x=it.startsWith('✗');const tx=it.replace(/^[✓✗]\s*/,'').split('|');
+   return `<div class="it${x?' x':''}"><div class="e">${tx[1]||(x?'✖️':'✅')}</div><div class="t">${tx[0]}</div><div class="m">${x?'✗':'✓'}</div></div>`}).join('');
+ // words
+ const parts=s.texte.split(/(<span class='f'>.*?<\/span>|<b>.*?<\/b>|\s+|<br>)/).filter(x=>x&&!/^\s+$/.test(x));
+ let n=0; $('ct').innerHTML=parts.map(x=>x=='<br>'?'<br>':`<span class="w" data-k="${n++}">${x.replace(/<\/?b>/g,'')}</span>`).join(' ');
+ s.nw=n; $('ci').textContent=s.icone||'💡';
+ // layout
+ const tb=$('ti').getBoundingClientRect().bottom; $('ul').style.top=(tb+12)+'px'; $('su').style.top=(tb+36)+'px';
+ const sb=(s.sous?$('su').getBoundingClientRect().bottom:tb+30); $('ic').style.top=(sb+40)+'px';
+ const ib=sb+40+330; $('its').style.top=(ib+50)+'px';
+ const itb=ib+50+$('its').offsetHeight; const capTop=Math.max(1400,itb+70); $('cap').style.top=capTop+'px';
+ const cb=capTop+$('cap').offsetHeight; if(cb>1830) throw new Error(`TROP LONG étape ${i+1} (${Math.round(cb)})`);
+}
+function render(t){let i=S.findIndex(s=>t<s.t0+s.d); if(i<0)i=S.length-1; const s=S[i]; if(i!=cur) show(i);
+ const lt=t-s.t0, a=eo(lt/.45);
+ const rem=Math.max(0,Math.ceil(DUR-t)); $('tm').textContent=`${Math.floor(rem/60)}:${String(rem%60).padStart(2,'0')}`;
+ $('st').style.opacity=a; $('st').style.transform=`translateY(${(1-a)*50}px)`;
+ const ic=$('ic'); const pop=lt<.8?0.7+0.3*eo(lt/.6)+0.06*Math.sin(E(lt/.8)*Math.PI):1; ic.style.transform=`scale(${pop})`;
+ const its=[...$('its').children]; its.forEach((e,k)=>{const at=.7+k*Math.min(1.4,(s.d-2)/Math.max(1,its.length)); const b=eo((lt-at)/.4);
+   e.style.opacity=b; e.style.transform=`translateX(${(1-b)*120}px)`; const nx=.7+(k+1)*Math.min(1.4,(s.d-2)/Math.max(1,its.length));
+   e.classList.toggle('on', lt>=at && (k==its.length-1 ? true : lt<nx) && its.length>1);});
+ const w0=.5, w1=s.d-.8, p=E((lt-w0)/(w1-w0)), k=Math.floor(p*s.nw);
+ document.querySelectorAll('#ct .w').forEach(e=>{const j=+e.dataset.k; e.className='w'+(j<k?' s':j==k&&p<1?' c':p>=1?' s':'');});
+ $('pb').style.width=(p*100)+'%';
+ $('cap').style.opacity=eo((lt-.2)/.4);}
+</script></body></html>
