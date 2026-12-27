@@ -6,7 +6,7 @@ Usage direct (test) : python3 voix.py "نص بالدارجة مع des mots fran�
 import asyncio, os, re, subprocess, sys, tempfile
 AR = os.environ.get('VOIX_AR', 'ar-MA-JamalNeural')
 FR = os.environ.get('VOIX_FR', 'fr-FR-HenriNeural')
-RATE = os.environ.get('VOIX_DEBIT', '+8%')
+RATE = os.environ.get('VOIX_DEBIT', '+16%')
 LAT = re.compile(r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ0-9'’\-\.]*")
 
 def nettoie(t):
@@ -44,16 +44,33 @@ async def _tts(text, voice, path):
 def dure(p):
     return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p]).strip())
 
+def _segment(texte, voix, mp3):
+    """Un bloc de voix : 4 essais, silences coupés, niveau sonore égalisé entre les deux voix."""
+    import time, numpy as np, soundfile as sf
+    for essai in range(4):
+        try: asyncio.run(_tts(texte, voix, mp3)); break
+        except Exception:
+            if essai == 3: raise
+            time.sleep(2 * (essai + 1))
+    wav = mp3[:-4] + '.wav'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp3, '-ac', '1', '-ar', '44100', wav], check=True)
+    x, sr = sf.read(wav); on = np.where(np.abs(x) > 0.012)[0]
+    if len(on): x = x[max(0, on[0] - int(.02 * sr)): on[-1] + int(.05 * sr)]
+    actif = x[np.abs(x) > 0.02]
+    if len(actif): x = x * (0.12 / np.sqrt((actif ** 2).mean()))
+    return np.clip(x, -1, 1), sr
+
 def synth(text, out_wav):
-    """Écrit out_wav (mono 44,1 kHz) et renvoie sa durée en secondes."""
-    d = tempfile.mkdtemp(); parts = []
-    for k, (l, s) in enumerate(morceaux(nettoie(text))):
-        p = os.path.join(d, f'{k}.mp3'); asyncio.run(_tts(s, AR if l == 'ar' else FR, p)); parts.append(p)
-    lst = os.path.join(d, 'l.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-ac', '1', '-ar', '44100',
-                    '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
-                    out_wav], check=True)
-    return dure(out_wav)
+    """Écrit out_wav (mono 44,1 kHz) et renvoie sa durée en secondes. VOIX_UNIQUE=nom : une seule voix pour tout."""
+    import numpy as np, soundfile as sf
+    d = tempfile.mkdtemp(); t = nettoie(text); unique = os.environ.get('VOIX_UNIQUE')
+    blocs = [(unique, t)] if unique else [(AR if l == 'ar' else FR, s) for l, s in morceaux(t)]
+    out = []; sr = 44100
+    for k, (v, s) in enumerate(blocs):
+        x, sr = _segment(s, v, os.path.join(d, f'{k}.mp3')); out.append(x)
+        if k < len(blocs) - 1: out.append(np.zeros(int((.28 if re.search(r'[.؟?!،,:]\s*$', s) else .07) * sr)))
+    x = np.concatenate(out); sf.write(out_wav, x, sr)
+    return len(x) / sr
 
 if __name__ == '__main__':
     print(morceaux(nettoie(sys.argv[1]))); print(round(synth(sys.argv[1], sys.argv[2]), 2), 's')
