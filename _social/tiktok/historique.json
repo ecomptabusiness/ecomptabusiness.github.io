@@ -1,5 +1,5 @@
 {
-  "regles": "Un post TikTok par jour à 12:00 (heure du Maroc) sur @excel.pro.max. Depuis le 27/12/2026 : format EXPLICATION pas à pas (gen_explainer.py, modèle explainer.html, 10-13 étapes, ~80-105 s), plus de quiz. Contenu hadef : fiscalité et comptabilité marocaines pratiques (TVA, RAS, IS/IR, taxe professionnelle, délais, écritures PCM) et parfois Excel pour comptables. 1 vidéo sur 4 environ : dernière étape = carte eCompta TVA (promo). Ne jamais répéter un sujet de 'publies'. Pas de nom personnel, pas de vrais noms de sociétés.",
+  "regles": "SUJETS : suivre PLAN.md. Un post TikTok par jour à 12:00 (heure du Maroc) sur @excel.pro.max. Depuis le 27/12/2026 : format EXPLICATION pas à pas (gen_explainer.py, modèle explainer.html, 10-13 étapes, ~80-105 s), plus de quiz. Contenu hadef : fiscalité et comptabilité marocaines pratiques (TVA, RAS, IS/IR, taxe professionnelle, délais, écritures PCM) et parfois Excel pour comptables. 1 vidéo sur 4 environ : dernière étape = carte eCompta TVA (promo). Ne jamais répéter un sujet de 'publies'. Pas de nom personnel, pas de vrais noms de sociétés.",
   "file_attente": [],
   "publies": [
     {
