@@ -44,6 +44,13 @@
       "sujet": "RAS TVA : qui l'applique, seuils 500/350/200 MDH, 75 % avec attestation / 100 % sans, attestation 90 jours (LF 2027), exemple 100 000 HT → 105 000 DH reçus",
       "fichier": "tiktok/2026-12-28_ex.mp4",
       "voix": true
+    },
+    {
+      "date": "2026-12-29",
+      "type": "EXPLICATION",
+      "sujet": "IR LF 2027 : tranche exonérée 40 000 → 60 000 DH (revenu net imposable) dès le 1/1/2027, 5 000 DH/mois, 37 % maintenu au-delà de 180 000 DH en 2027, réforme jusqu'en 2031, exemple 5 000 DH/mois → gain 2 000 DH/an",
+      "fichier": "tiktok/2026-12-29_ex.mp4",
+      "voix": false
     }
   ]
 }
