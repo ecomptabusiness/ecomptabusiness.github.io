@@ -295,6 +295,21 @@
    "date": "2026-12-30",
    "type": "QUIZ",
    "sujet": "Compte PCM des droits d'enregistrement et de timbre (6167, sous-compte 61671)"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "ASTUCE",
+   "sujet": "Excel : balance âgée clients (jours de retard MAX/AUJOURDHUI, tranches SI 0-30/31-90/+90 j, SOMME.SI par tranche, provision 3942 au-delà de 90 j)"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "FICHE",
+   "sujet": "Produits constatés d'avance au 31/12 (abonnement 12 000 HT facturé 1/10, part 2027 9 000, 712x/4491, contrepassation au 1/1)"
+  },
+  {
+   "date": "2026-12-31",
+   "type": "QUIZ",
+   "sujet": "Compte PCM des honoraires (6136 Rémunérations d'intermédiaires et honoraires)"
   }
  ]
 }
