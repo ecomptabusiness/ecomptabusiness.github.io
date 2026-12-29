@@ -9,7 +9,7 @@ Règles : prendre le premier sujet de « Demandes », sinon le sujet prévu pour
 ## Phase 1 : Loi de finances 2027
 - [x] 28/12 RAS TVA et attestation 90 jours
 - [x] 29/12 (fait le 28/12, sans voix ; tranches intermédiaires non montrées faute de 2e source) IR : exonéré jusqu'à 60 000 DH/an (avant 40 000), nouveau barème 2027, exemple de gain
-- [ ] 30/12 (exception, à temps pour le 31/12) Inventaire physique du 31 décembre : quoi compter, comment, preuves à garder
+- [x] 30/12 (fait le 29/12, sans voix : ElevenLabs en plan gratuit) Inventaire physique du 31 décembre : quoi compter, comment, preuves à garder
 - [ ] 31/12 Paie de janvier 2027 : frais professionnels 45 % (avant 35 %, plafond 35 000 DH ; exceptions de catégories à vérifier), charges de famille 700 DH/personne, plafond 4 200
 - [ ] 01/01 Récap : 5 changements qui commencent aujourd'hui
 - [ ] 02/01 Auto-entrepreneur : 100 000 DH par client (avant 80 000), 20 % sur l'excédent (avant 30 %)
