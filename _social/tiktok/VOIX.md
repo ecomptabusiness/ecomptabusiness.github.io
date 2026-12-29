@@ -8,3 +8,14 @@ Voix unique : **Houssam**, voice_id `NMWQDQipWXm8HlCLKapi`, modèle `eleven_v4`,
 5. Télécharger l'audio (`generations[0].thumbnail_url` ou content_url, domaine elevenlabsusercontent.com) avec curl.
 6. `python3 gen_explainer.py contenu.json sortie --audio voix.mp3 --mots mots.json` (ajouter `--stills` pour les images de contrôle). Une erreur « mots décalés » = le texte des champs "voix" diffère du texte envoyé.
 7. Buffer : metadata tiktok isAiGenerated true. Ne pas commiter le mp3 seul.
+
+## Vocabulaire : termes comptables en FRANÇAIS (demande de l'utilisateur, 29/12/2026, pour toutes les vidéos à venir)
+Tout terme de comptabilité, de fiscalité ou de paie se dit et s'écrit en français, jamais traduit en arabe, dans "voix", "texte", "titre", "sous", "items", "label" et dans la légende. La darija sert à expliquer autour. L'utilisateur a cité « المخزون » (dire « le stock ») comme exemple à corriger et « le prix de revient » comme bon exemple.
+- المخزون → le stock ; الجرد → l'inventaire ; السلعة → les marchandises ; المواد الأولية → les matières premières
+- الحسابات → la comptabilité / les comptes ; السنة المحاسبية → l'exercice ; التكلفة → le coût ; ثمن الشرا → le prix d'achat
+- الفاتورة → la facture ; التصريح → la déclaration ; الفروقات → les écarts ; ورقة تأكيد → une confirmation ; أوراق العد → les fiches de comptage
+- الكليان → le client ; المورد → le fournisseur ; الضريبة → l'impôt / la TVA / l'IS / l'IR ; الأجر → le salaire
+Même règle pour tout autre terme du métier. Avant de fabriquer la voix, relire le texte et remplacer les termes restés en arabe. Garder un espace entre une préposition arabe et le mot français (« ب le stock », « ديال la facture ») et faire attention à l'ordre des mots à l'écran.
+
+## Coût constaté
+736 crédits pour 1 472 caractères (plan Starter, 29/12/2026) ; l'estimation affichée avant génération était le double.
