@@ -102,7 +102,7 @@
      "✓ ولا Cours du jour إلا قل|📉"
     ],
     "texte": "المخزون كيتقيم ب <b>prix de revient</b> ولا ب <b>cours du jour</b> إلا كان هو اللي أقل.",
-    "voix": "دابا شحال كتسوى هاد السلعة؟ l'article huit ديال le CGI كيقول: كتقيمها بle prix de revient، ولا بle cours du jour إلا كان أقل."
+    "voix": "دابا شحال كتسوى هاد السلعة؟ l'article huit ديال le CGI كيقول: كتقيمها ب le prix de revient، ولا ب le cours du jour إلا كان أقل."
    },
    {
     "label": "الفخ الثاني",
@@ -127,7 +127,7 @@
      "✓ Cours du jour : 90 DH|📉"
     ],
     "texte": "مثال : فالجرد لقيتي <span class='f'>200</span> كرطونة، تكلفات ليك <span class='f'>150 DH</span> للوحدة، و اليوم ما كتبيعش غير ب <span class='f'>90 DH</span>.",
-    "voix": "نعطيك مثال: فالجرد لقيتي deux cents كرطونة، كل وحدة تكلفات ليك cent cinquante dirhams، و اليوم ما كتبيعش غير بquatre-vingt-dix dirhams."
+    "voix": "نعطيك مثال: فالجرد لقيتي deux cents كرطونة، كل وحدة تكلفات ليك cent cinquante dirhams، و اليوم ما كتبيعش غير ب quatre-vingt-dix dirhams."
    },
    {
     "label": "الحساب",
