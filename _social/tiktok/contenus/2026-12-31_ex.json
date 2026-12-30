@@ -1,0 +1,175 @@
+[
+ {
+  "id": "2026-12-31_ex",
+  "steps": [
+   {
+    "label": "السؤال",
+    "titre": "شنو تبدل ف la paie؟",
+    "sous": "من <span class='f'>1/1/2027</span>",
+    "icone": "❓",
+    "ton": "k",
+    "items": [
+     "✓ Frais professionnels|💼",
+     "✓ Charges de famille|👨‍👩‍👧",
+     "✓ مثال بالأرقام|🧮"
+    ],
+    "texte": "من غدا، <b>la paie</b> ديال janvier غادي تتحسب بقواعد جداد. واش عارفهم؟",
+    "voix": "من غدا، la paie ديال janvier غادي تتحسب بقواعد جداد. واش عارفهم؟"
+   },
+   {
+    "label": "التعريف",
+    "titre": "Frais professionnels",
+    "sous": "Déduction forfaitaire",
+    "icone": "💼",
+    "items": [
+     "✓ نسبة جزافية|📊",
+     "✓ كتنقص la base ديال l'IR|📉"
+    ],
+    "texte": "<b>Les frais professionnels</b> هي نسبة جزافية كتنقص من <b>le salaire brut imposable</b> قبل ما تحسب l'IR.",
+    "voix": "les frais professionnels هي نسبة كتنقص من le brut imposable قبل ما نحسبو l'IR ديال الشهر."
+   },
+   {
+    "label": "حتى ل 2026",
+    "titre": "القاعدة القديمة",
+    "sous": "CGI · article <span class='f'>59</span>",
+    "icone": "📜",
+    "items": [
+     "✓ 35 % : ≤ 78 000 DH/an|📊",
+     "✓ 25 % : > 78 000 DH/an|📈",
+     "✓ Plafond : 35 000 DH/an|🔒"
+    ],
+    "texte": "حتى ل <span class='f'>2026</span>، كان <span class='f'>35 %</span> إلا كان le brut imposable ديال العام ما فاتش <span class='f'>78 000 DH</span>، و <span class='f'>25 %</span> إلا فاتها.",
+    "voix": "حتى ل deux mille vingt-six كانت النسبة trente-cinq pour cent ولا vingt-cinq إلا فات le brut soixante-dix-huit mille فالعام."
+   },
+   {
+    "label": "الجديد",
+    "titre": "Taux unique <span class='f'>45 %</span>",
+    "sous": "LF <span class='f'>2027</span> · من <span class='f'>1/1/2027</span>",
+    "icone": "🆕",
+    "ton": "v",
+    "items": [
+     "✓ Taux unique : 45 %|✅",
+     "✓ Plafond : 35 000 DH/an|🔒"
+    ],
+    "texte": "من <span class='f'>1/1/2027</span>، <b>taux unique</b> ديال <span class='f'>45 %</span> للجميع، و le plafond باقي <span class='f'>35 000 DH</span> فالعام.",
+    "voix": "من واحد janvier ولات taux unique ديال quarante-cinq pour cent للجميع، و le plafond باقي trente-cinq mille فالعام."
+   },
+   {
+    "label": "الفخ",
+    "titre": "فين كيوقف الخصم؟",
+    "sous": "<span class='f'>35 000 ÷ 12 = 2 916,67 DH</span>",
+    "icone": "⚠️",
+    "ton": "r",
+    "items": [
+     "✓ Max : 2 916,67 DH/mois|🔒",
+     "✓ Seuil : 6 481,48 DH/mois|⚠️"
+    ],
+    "texte": "<span class='f'>45 %</span> ماشي بلا حدود: الخصم كيوقف ف <span class='f'>2 916,67 DH</span> فالشهر، يعني من <span class='f'>6 481,48 DH</span> ديال brut imposable و فوق.",
+    "voix": "و هنا الفخ! le plafond هو deux mille neuf cent seize dirhams فالشهر. يعني فوق six mille quatre cent quatre-vingts ديال brut الخصم ما كيزيدش."
+   },
+   {
+    "label": "مثال",
+    "titre": "مثال بالأرقام",
+    "sous": "Brut imposable <span class='f'>8 000 DH</span> فالشهر",
+    "icone": "🧾",
+    "items": [
+     "✓ 2026 : 25 % = 2 000 DH|📊",
+     "✓ 2027 : 45 % = 3 600 DH|📈"
+    ],
+    "texte": "le brut imposable <span class='f'>8 000 DH</span> فالشهر، يعني <span class='f'>96 000 DH</span> فالعام، فوق <span class='f'>78 000</span>، إذن ف <span class='f'>2026</span> كان <span class='f'>25 %</span>.",
+    "voix": "مثال: brut imposable ديال huit mille فالشهر. ف deux mille vingt-six كانت النسبة vingt-cinq pour cent يعني deux mille dirhams فالشهر."
+   },
+   {
+    "label": "الحساب",
+    "titre": "<span class='f'>2 916,67 DH</span>",
+    "sous": "ماشي <span class='f'>3 600 DH</span>",
+    "icone": "🧮",
+    "items": [
+     "✓ 45 % × 8 000 = 3 600|🧮",
+     "✗ فوق le plafond|❌",
+     "✓ Déduction : 2 916,67|✅"
+    ],
+    "texte": "<span class='f'>45 % × 8 000 = 3 600 DH</span>، ولكن le plafond هو <span class='f'>2 916,67 DH</span>، إذن الخصم هو le plafond.",
+    "voix": "ف deux mille vingt-sept quarante-cinq pour cent ديال huit mille هي trois mille six cents ولكن كناخدو غير le plafond اللي هو deux mille neuf cent seize فالشهر."
+   },
+   {
+    "label": "النتيجة",
+    "titre": "+ <span class='f'>916,67 DH</span>",
+    "sous": "خصم زايد كل شهر",
+    "icone": "📈",
+    "ton": "v",
+    "items": [
+     "✓ 2026 : 2 000 DH|📊",
+     "✓ 2027 : 2 916,67 DH|📈"
+    ],
+    "texte": "الخصم طلع من <span class='f'>2 000</span> ل <span class='f'>2 916,67 DH</span>، يعني <b>le net imposable</b> كينقص ب <span class='f'>916,67 DH</span> فالشهر.",
+    "voix": "النتيجة: le net imposable كينقص ب neuf cent seize dirhams فالشهر، و l'IR كينقص معاه."
+   },
+   {
+    "label": "التبديل 2",
+    "titre": "Charges de famille",
+    "sous": "CGI · article <span class='f'>74</span>",
+    "icone": "👨‍👩‍👧",
+    "items": [
+     "✓ 600 → 700 DH/an|👤",
+     "✓ Max : 6 personnes|👥",
+     "✓ Plafond : 4 200 DH/an|🔒"
+    ],
+    "texte": "الخصم طلع من <span class='f'>600</span> ل <span class='f'>700 DH</span> فالعام على كل <b>personne à charge</b>، حتى ل <span class='f'>6</span>، يعني <span class='f'>4 200 DH</span>.",
+    "voix": "التبديل التاني: les charges de famille طلعو ل sept cents dirhams على كل personne à charge فالعام، و le plafond ولا quatre mille deux cents فالعام."
+   },
+   {
+    "label": "فالشهر",
+    "titre": "شحال فالشهر؟",
+    "sous": "<span class='f'>700 ÷ 12 = 58,33 DH</span>",
+    "icone": "💰",
+    "ton": "r",
+    "items": [
+     "✓ Avant : 50 DH/mois|📊",
+     "✓ 2027 : 58,33 DH/mois|📈",
+     "✗ l'IR سالب|❌"
+    ],
+    "texte": "كل <b>personne à charge</b> كتنقص من l'IR <span class='f'>58,33 DH</span> فالشهر بلاصة <span class='f'>50 DH</span>. و كتنقص من l'IR، ماشي من le salaire.",
+    "voix": "فالشهر كتولي cinquante-huit dirhams بلاصة cinquante قبل. و ردو البال: كتنقص من l'IR نيشان ماشي من le salaire ديالك."
+   },
+   {
+    "label": "مثال 2",
+    "titre": "<span class='f'>3</span> personnes à charge",
+    "sous": "Le conjoint و جوج ولاد",
+    "icone": "👪",
+    "items": [
+     "✓ 3 × 700 = 2 100 DH/an|🧮",
+     "✓ Par mois : 175 DH|✅",
+     "✓ Avant : 150 DH|📊"
+    ],
+    "texte": "<span class='f'>3 × 700 = 2 100 DH</span> فالعام، يعني <span class='f'>175 DH</span> فالشهر كتنقص من l'IR، بلاصة <span class='f'>150 DH</span>.",
+    "voix": "مثال: إلا عندك le conjoint و جوج ولاد يعني trois personnes à charge كيعطيوك cent soixante-quinze dirhams بلاصة cent cinquante فالشهر."
+   },
+   {
+    "label": "الخلاصة",
+    "titre": "حدث la paie ديالك",
+    "sous": "قبل les bulletins ديال janvier",
+    "icone": "✅",
+    "items": [
+     "✓ Frais pro : 45 %|💼",
+     "✓ Plafond 35 000 DH/an|🔒",
+     "✓ 700 DH/personne|👨‍👩‍👧"
+    ],
+    "texte": "قبل ما تخرج <b>les bulletins</b> ديال janvier، حدث les paramètres: <span class='f'>45 %</span>، plafond <span class='f'>35 000 DH</span>، و <span class='f'>700 DH</span> على كل personne à charge.",
+    "voix": "الخلاصة: قبل les bulletins ديال janvier حدث les paramètres ديال la paie ديالك."
+   },
+   {
+    "label": "تابعنا",
+    "titre": "تابع الصفحة",
+    "sous": "Fiscalité · Comptabilité · Excel",
+    "icone": "🔔",
+    "ton": "k",
+    "items": [
+     "✓ معلومة مفيدة كل نهار|💡"
+    ],
+    "texte": "إلا عجباتك المعلومة، <b>تابع الصفحة</b> و پارتاجيها مع صحابك المحاسبين.",
+    "voix": "إلا عجباتك المعلومة، تابع الصفحة، و پارتاجيها مع صحابك المحاسبين."
+   }
+  ]
+ }
+]
