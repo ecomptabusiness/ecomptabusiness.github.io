@@ -310,6 +310,21 @@
    "date": "2026-12-31",
    "type": "QUIZ",
    "sujet": "Compte PCM des honoraires (6136 Rémunérations d'intermédiaires et honoraires)"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "ASTUCE",
+   "sujet": "Excel : tableau d'amortissement d'un emprunt (VPM, INTPER, PRINCPER ; 200 000 DH, 6 %, 60 mois → 3 866,56 ; intérêts 6311, capital 1481)"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "CARROUSEL",
+   "sujet": "Cas pratique : amortissement dégressif (machine 100 000 HT, 5 ans, coef. 2 → 40 % ; 40 000/24 000/14 400 puis bascule linéaire 10 800 ×2 ; coefficients 1,5/2/3, exclusions immeubles et véhicules de personnes ; 6193/28332)"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "QUIZ",
+   "sujet": "Compte PCM des primes d'assurances (6134)"
   }
  ]
 }
