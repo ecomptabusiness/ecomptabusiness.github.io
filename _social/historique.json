@@ -325,6 +325,21 @@
    "date": "2027-01-01",
    "type": "QUIZ",
    "sujet": "Compte PCM des primes d'assurances (6134)"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "FICHE",
+   "sujet": "Comptabiliser les frais bancaires du relevé (commissions 6147, agios 6311, TVA 10 % 34552, banque 5141 ; ex. 200+20 et 500+50 = 770)"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "REEL",
+   "sujet": "Reel : chèque client impayé (remise 5141/3421, retour impayé 3421/5141 12 000, frais 6147+34552/5141, provision 6196/3942 si douteux)"
+  },
+  {
+   "date": "2027-01-02",
+   "type": "QUIZ",
+   "sujet": "Compte PCM des frais de publicité (6144 Publicité, publications et relations publiques)"
   }
  ]
 }
