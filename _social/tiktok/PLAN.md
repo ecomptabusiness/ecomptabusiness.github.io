@@ -11,7 +11,7 @@ Règles : prendre le premier sujet de « Demandes », sinon le sujet prévu pour
 - [x] 29/12 (fait le 28/12, sans voix ; tranches intermédiaires non montrées faute de 2e source) IR : exonéré jusqu'à 60 000 DH/an (avant 40 000), nouveau barème 2027, exemple de gain
 - [x] 30/12 (fait le 29/12, avec voix) Inventaire physique du 31 décembre : quoi compter, comment, preuves à garder
 - [x] 31/12 (fait le 30/12, avec voix ; exception marine marchande 40 % non montrée) Paie de janvier 2027 : frais professionnels 45 % (avant 35 %, plafond 35 000 DH ; exceptions de catégories à vérifier), charges de famille 700 DH/personne, plafond 4 200
-- [ ] 01/01 Récap : 5 changements qui commencent aujourd'hui
+- [x] 01/01 (fait le 31/12, avec voix, promo eCompta TVA) Récap : 5 changements qui commencent aujourd'hui (auto-entrepreneur, loyers, stage, attestation 90 jours, restitution RAS TVA ; dépôt bancaire non montré faute de 2e source)
 - [ ] 02/01 Auto-entrepreneur : 100 000 DH par client (avant 80 000), 20 % sur l'excédent (avant 30 %)
 - [ ] 03/01 Versement bancaire accepté pour déduire charge et TVA : garder le bordereau (art. 106-II, 11-II, 193)
 - [ ] 04/01 Chèques impayés : contribution unique 1,5 %, plafonds 10 000 / 50 000 DH, à payer en 2027

@@ -1,0 +1,175 @@
+[
+ {
+  "id": "2027-01-01_ex",
+  "steps": [
+   {
+    "label": "السؤال",
+    "titre": "شنو بدا اليوم؟",
+    "sous": "<span class='f'>5</span> تبديلات من <span class='f'>1/1/2027</span>",
+    "icone": "❓",
+    "ton": "k",
+    "items": [
+     "✓ Auto-entrepreneur|🧑‍💻",
+     "✓ Loyers و Stage|🏠",
+     "✓ RAS TVA|🧾"
+    ],
+    "texte": "اليوم بدات <b>la loi de finances 2027</b>. عندي ليك <span class='f'>5</span> تبديلات خاصك تعرفهم من دابا.",
+    "voix": "اليوم بدات la loi de finances ديال deux mille vingt-sept رسميا، و عندي ليك خمسة تبديلات خاصك تعرفهم."
+   },
+   {
+    "label": "التعريف",
+    "titre": "القانون رقم <span class='f'>60-26</span>",
+    "sous": "BO <span class='f'>7568 bis</span> · <span class='f'>11/12/2026</span>",
+    "icone": "📜",
+    "items": [
+     "✓ كيبدل le CGI|📘",
+     "✓ من 1/1/2027|📅",
+     "✗ شي إجراءات من بعد|⏳"
+    ],
+    "texte": "القانون تنشر ف <b>le Bulletin officiel</b> نهار <span class='f'>11/12/2026</span>، و كيتطبق من <span class='f'>1/1/2027</span> من غير شي إجراءات عندهم تاريخ آخر.",
+    "voix": "la loi de finances كتطبق من اليوم، من غير شي إجراءات عندهم تاريخ آخر من بعد."
+   },
+   {
+    "label": "التبديل 1",
+    "titre": "Auto-entrepreneur",
+    "sous": "Le seuil ديال كل client",
+    "icone": "🧑‍💻",
+    "ton": "v",
+    "items": [
+     "✓ 80 000 → 100 000 DH|📈",
+     "✓ 30 % → 20 %|📉",
+     "✓ Le client يقتطع|🧾"
+    ],
+    "texte": "إلا فات <b>l'auto-entrepreneur</b> <span class='f'>100 000 DH</span> مع نفس <b>le client</b>، le client كيقتطع <span class='f'>20 %</span> على الزايد، بلاصة <span class='f'>30 %</span> فوق <span class='f'>80 000</span>.",
+    "voix": "التبديل الأول ف l'auto-entrepreneur ديالنا. le seuil مع نفس le client طلع ل cent mille dirhams فالعام، و la retenue على الزايد نزلات ل vingt pour cent بلاصة trente فالمية."
+   },
+   {
+    "label": "مثال",
+    "titre": "<span class='f'>130 000 DH</span> مع client واحد",
+    "sous": "Les sommes versées ف <span class='f'>2027</span>",
+    "icone": "🧮",
+    "items": [
+     "✓ 2027 : 30 000 × 20 %|🧮",
+     "✓ = 6 000 DH|✅",
+     "✗ Avant : 15 000 DH|❌"
+    ],
+    "texte": "الزايد <span class='f'>130 000 − 100 000 = 30 000</span>، و <span class='f'>30 000 × 20 % = 6 000 DH</span>. قبل كانت <span class='f'>50 000 × 30 % = 15 000 DH</span>.",
+    "voix": "مثال: client خلص auto-entrepreneur ب cent trente mille فالعام. la retenue ولات six mille dirhams بلاصة quinze mille قبل."
+   },
+   {
+    "label": "التبديل 2",
+    "titre": "Les loyers",
+    "sous": "Dispense de retenue à la source",
+    "icone": "🏠",
+    "items": [
+     "✓ 40 000 → 60 000 DH/an|📈",
+     "✓ على كل propriétaire|👤"
+    ],
+    "texte": "إلا كان <b>le loyer brut</b> ديال العام ما فاتش <span class='f'>60 000 DH</span> لنفس <b>le propriétaire</b>، ما كاينش <b>la retenue à la source</b>.",
+    "voix": "التبديل التاني ف les loyers ديال الكرا. إلا le loyer brut ما فاتش soixante mille فالعام لنفس le propriétaire ما كايناش la retenue à la source عليه. قبل كان quarante mille فقط."
+   },
+   {
+    "label": "مثال 2",
+    "titre": "مثال بالأرقام",
+    "sous": "Loyer <span class='f'>4 500 DH</span>/mois = <span class='f'>54 000 DH</span>/an",
+    "icone": "🧾",
+    "ton": "v",
+    "items": [
+     "✗ 2026 : > 40 000 DH|❌",
+     "✓ 2027 : ≤ 60 000 DH|✅"
+    ],
+    "texte": "<span class='f'>54 000 DH</span> كانت فوق <span class='f'>40 000</span>، دابا تحت <span class='f'>60 000</span>، إذن من اليوم ما كتقتطعش.",
+    "voix": "مثال: loyer ديال quatre mille cinq cents فالشهر يعني cinquante-quatre mille فالعام. ف deux mille vingt-six كانت فيه la retenue و من اليوم لا."
+   },
+   {
+    "label": "التبديل 3",
+    "titre": "L'indemnité de stage",
+    "sous": "Exonérée de l'IR",
+    "icone": "🎓",
+    "items": [
+     "✓ 6 000 → 8 000 DH/mois|📈",
+     "✓ Brut mensuel|💰"
+    ],
+    "texte": "<b>L'indemnité de stage</b> ولات معفية من l'IR حتى ل <span class='f'>8 000 DH</span> فالشهر، بلاصة <span class='f'>6 000 DH</span>.",
+    "voix": "التبديل التالت: l'indemnité de stage ولات exonérée de l'IR حتى ل huit mille dirhams فالشهر بلاصة six mille قبل."
+   },
+   {
+    "label": "الفخ",
+    "titre": "الفخ ديال le contrat",
+    "sous": "Contrats conclus من <span class='f'>1/1/2027</span>",
+    "icone": "⚠️",
+    "ton": "r",
+    "items": [
+     "✓ Contrat 2027 : 8 000|✅",
+     "✗ Contrat 2026 : 6 000|❌"
+    ],
+    "texte": "<span class='f'>8 000 DH</span> كتطبق غير على <b>les contrats</b> اللي تسناو من <span class='f'>1/1/2027</span>. Contrat ديال <span class='f'>2026</span> كيبقى على <span class='f'>6 000</span>.",
+    "voix": "و هنا الفخ! huit mille غير ل les contrats اللي تسناو من اليوم. contrat ديال deux mille vingt-six كيبقى على six mille كيف كان."
+   },
+   {
+    "label": "التبديل 4",
+    "titre": "L'attestation <span class='f'>90</span> jours",
+    "sous": "Attestation de régularité fiscale",
+    "icone": "📄",
+    "items": [
+     "✓ 6 mois → 90 jours|⏱️",
+     "✓ RAS TVA : 75 %|🧾",
+     "✗ Sans attestation : 100 %|❌"
+    ],
+    "texte": "باش تطبق <b>la RAS TVA</b> ب <span class='f'>75 %</span> بلاصة <span class='f'>100 %</span>، خاص <b>l'attestation</b> يكون عندها أقل من <span class='f'>90</span> يوم.",
+    "voix": "التبديل الرابع: l'attestation de régularité fiscale ولات صالحة quatre-vingt-dix jours بلاصة six mois قبل. بلا بيها la RAS TVA كتولي cent pour cent كاملة."
+   },
+   {
+    "label": "التبديل 5",
+    "titre": "L'excédent de RAS TVA",
+    "sous": "Restitution sur demande",
+    "icone": "💸",
+    "ton": "v",
+    "items": [
+     "✓ Demande de restitution|📝",
+     "✓ Délai : 30 jours|📅"
+    ],
+    "texte": "<b>L'excédent de la retenue</b> اللي ما تقدرش تخصمو، كيترجع ليك على <b>demande</b> ف <span class='f'>30</span> يوم من نهار الإيداع.",
+    "voix": "التبديل الخامس: l'excédent de la RAS TVA كيترجع ليك sur demande ف trente jours من نهار le dépôt ديال الطلب."
+   },
+   {
+    "label": "eCompta TVA",
+    "titre": "eCompta TVA",
+    "sous": "Logiciel Windows · ecompta.pro",
+    "icone": "💻",
+    "items": [
+     "✓ La TVA collectée|🧾",
+     "✓ La TVA déductible|📊",
+     "✓ La déclaration|✅"
+    ],
+    "texte": "<b>eCompta TVA</b> كيحسب ليك هادشي أوتوماتيك، من les factures حتى la déclaration.",
+    "voix": "و eCompta TVA كيحسب ليك هادشي أوتوماتيك، من les factures حتى la déclaration ديالك."
+   },
+   {
+    "label": "الخلاصة",
+    "titre": "حدث les paramètres",
+    "sous": "قبل أول paiement ف <span class='f'>2027</span>",
+    "icone": "✅",
+    "items": [
+     "✓ Auto-entrepreneur|🧑‍💻",
+     "✓ Loyers و Stage|🏠",
+     "✓ Attestations|📄"
+    ],
+    "texte": "قبل أول <b>paiement</b> ديال <span class='f'>2027</span>، حدث les paramètres و راجع les attestations ديال les fournisseurs.",
+    "voix": "الخلاصة: قبل أول paiement ديال deux mille vingt-sept حدث les paramètres و راجع les attestations ديال les fournisseurs ديالك."
+   },
+   {
+    "label": "تابعنا",
+    "titre": "تابع الصفحة",
+    "sous": "Fiscalité · Comptabilité · Excel",
+    "icone": "🔔",
+    "ton": "k",
+    "items": [
+     "✓ معلومة مفيدة كل نهار|💡"
+    ],
+    "texte": "إلا عجباتك المعلومة، <b>تابع الصفحة</b> و پارتاجيها مع صحابك المحاسبين.",
+    "voix": "إلا عجباتك المعلومة، تابع الصفحة، و پارتاجيها مع صحابك المحاسبين."
+   }
+  ]
+ }
+]

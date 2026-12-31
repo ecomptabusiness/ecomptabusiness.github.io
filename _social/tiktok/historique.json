@@ -65,6 +65,13 @@
    "sujet": "Paie de janvier 2027 (LF 2027) : frais professionnels taux unique 45 % (avant 35 %/25 % selon 78 000 DH), plafond 35 000 DH/an maintenu = 2 916,67 DH/mois atteint dès 6 481,48 DH de brut imposable ; exemple 8 000 DH/mois → déduction 2 000 → 2 916,67 (+916,67) ; charges de famille 600 → 700 DH/personne, plafond 3 600 → 4 200 (6 personnes), 58,33 DH/mois, imputées sur l'IR ; exemple 3 personnes 175 DH/mois au lieu de 150",
    "fichier": "tiktok/2026-12-31_ex.mp4",
    "voix": true
+  },
+  {
+   "date": "2027-01-01",
+   "type": "PROMO",
+   "sujet": "Récap LF 2027 (dès 1/1/2027) : 5 changements — auto-entrepreneur 100 000 DH par client et RAS 20 % sur l'excédent (exemple 130 000 → 6 000 au lieu de 15 000), loyers : dispense de RAS jusqu'à 60 000 DH/an (exemple 4 500/mois), indemnité de stage 8 000 DH/mois pour les contrats conclus dès 1/1/2027 (piège), attestation de régularité fiscale 90 jours (RAS TVA 75 %/100 %), excédent de RAS TVA restitué sur demande sous 30 jours ; étape eCompta TVA",
+   "fichier": "tiktok/2027-01-01_ex.mp4",
+   "voix": true
   }
  ]
 }
