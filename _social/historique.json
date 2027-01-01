@@ -340,6 +340,21 @@
    "date": "2027-01-02",
    "type": "QUIZ",
    "sujet": "Compte PCM des frais de publicité (6144 Publicité, publications et relations publiques)"
+  },
+  {
+   "date": "2027-01-03",
+   "type": "RECAP",
+   "sujet": "Récap de la semaine 28/12-2/1 : écritures (emprunt 5141/1481, frais bancaires 6147/6311/34552, chèque impayé 3421/5141, provision 6196/3942), clôture (PCA 4491, intérêts courus 6311/4493, avoir 6119), fiscalité (amendes non déductibles, mentions facture, dégressif 40 %), Excel (SERIE.JOUR.OUVRE, balance âgée, VPM), réponses quiz"
+  },
+  {
+   "date": "2027-01-03",
+   "type": "ASTUCE",
+   "sujet": "Excel : repérer les trous et doublons dans la numérotation des factures (=SI(A3-A2>1;\"Trou\"), =A3-A2-1, NB.SI doublons, avoir pour facture annulée)"
+  },
+  {
+   "date": "2027-01-03",
+   "type": "QUIZ",
+   "sujet": "Compte PCM des achats de marchandises (6111)"
   }
  ]
 }
