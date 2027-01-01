@@ -1,0 +1,166 @@
+[
+ {
+  "id": "2027-01-02_ex",
+  "steps": [
+   {
+    "label": "السؤال",
+    "titre": "شيك قديم ما تخلصش؟",
+    "sous": "كاينة فرصة ف <span class='f'>2027</span>",
+    "icone": "❓",
+    "ton": "k",
+    "items": [
+     "✓ شنو هي الفرصة؟|🤔",
+     "✓ شحال كتخلص؟|💵",
+     "✓ مثال بالأرقام|🧮"
+    ],
+    "texte": "عندك ولا عند شي client ديالك <b>chèque impayé</b> قديم؟ <b>la loi de finances 2027</b> جابت فرصة.",
+    "voix": "عندك ولا عند شي client ديالك chèque impayé قديم؟ la loi de finances ديال deux mille vingt-sept جابت فرصة خاصك تعرفها."
+   },
+   {
+    "label": "التعريف",
+    "titre": "Contribution libératoire",
+    "sous": "على les amendes ديال الشيك",
+    "icone": "📜",
+    "items": [
+     "✓ كتخلص مبلغ صغير|💵",
+     "✓ و كتسالي مع les amendes|✅"
+    ],
+    "texte": "سميتها <b>contribution libératoire</b> : كتخلص مبلغ صغير، و كتسالي مع <b>les amendes</b> ديال الشيك.",
+    "voix": "سميتها la contribution libératoire: كتخلص مبلغ صغير، و كتسالي مع les amendes ديال incidents de paiement ديال الشيك."
+   },
+   {
+    "label": "شكون",
+    "titre": "شكون معني؟",
+    "sous": "Article 7 ter ديال loi de finances",
+    "icone": "👥",
+    "items": [
+     "✓ Personnes physiques|🧑",
+     "✓ Personnes morales|🏢"
+    ],
+    "texte": "معنيين <b>les personnes physiques</b> و <b>les personnes morales</b> اللي عندهم chèques impayés ما تسواوش.",
+    "voix": "شكون معني؟ les personnes physiques و حتى les personnes morales، اللي عندهم chèques impayés ما تسواوش."
+   },
+   {
+    "label": "الشرط",
+    "titre": "قبل <span class='f'>31/12/2026</span>",
+    "sous": "تاريخ la présentation ديال الشيك",
+    "icone": "📅",
+    "items": [
+     "✓ قبل 31/12/2026|📌",
+     "✓ ما تسواش مازال|⏳"
+    ],
+    "texte": "الشيك خاصو يكون <b>présenté au paiement</b> حتى <span class='f'>31/12/2026</span>، كيفما كان le rang ديالو، و باقي ما تسواش.",
+    "voix": "الشرط: الشيك خاصو يكون présenté au paiement قبل trente et un décembre deux mille vingt-six، كيفما كان le rang ديالو، و باقي ما تسواش."
+   },
+   {
+    "label": "النسبة",
+    "titre": "<span class='f'>1,5%</span>",
+    "sous": "من le montant ديال الشيكات",
+    "icone": "%",
+    "items": [
+     "✓ 1,5% من le montant|📊"
+    ],
+    "texte": "كتخلص <span class='f'>1,5%</span> من <b>le montant</b> ديال الشيكات اللي ما تخلصوش، مرة وحدة.",
+    "voix": "شحال كتخلص؟ un virgule cinq pour cent فقط من le montant ديال الشيكات."
+   },
+   {
+    "label": "Le plafond",
+    "titre": "Plafond",
+    "sous": "كيفما كان عدد الشيكات",
+    "icone": "🔒",
+    "ton": "k",
+    "items": [
+     "✓ Personne physique : 10 000 DH|🧑",
+     "✓ Personne morale : 50 000 DH|🏢"
+    ],
+    "texte": "و عندها <b>plafond</b> : <span class='f'>10 000 DH</span> ل personne physique، و <span class='f'>50 000 DH</span> ل personne morale، كيفما كان عدد الشيكات.",
+    "voix": "و عندها plafond: dix mille dirhams ل la personne physique، و cinquante mille ل la personne morale، كيفما كان عدد الشيكات."
+   },
+   {
+    "label": "الأجل",
+    "titre": "غير ف <span class='f'>2027</span>",
+    "sous": "paiement مرة وحدة",
+    "icone": "⏳",
+    "items": [
+     "✓ مرة وحدة|1️⃣",
+     "✓ خلال 2027|🗓️"
+    ],
+    "texte": "le paiement خاصو يكون <b>مرة وحدة</b>، خلال العام ديال <span class='f'>2027</span>.",
+    "voix": "و le paiement خاصو يكون مرة وحدة، خلال deux mille vingt-sept، ماشي من بعد."
+   },
+   {
+    "label": "الفخ",
+    "titre": "الدين باقي",
+    "sous": "le bénéficiaire خاصو يتخلص",
+    "icone": "⚠️",
+    "ton": "r",
+    "items": [
+     "✓ كتحيد les amendes|✅",
+     "✗ ما كتحيدش الدين|❌"
+    ],
+    "texte": "رد بالك : هاد contribution كتحيد غير <b>les amendes</b>. المبلغ ديال الشيك باقي دين خاصك تخلصو.",
+    "voix": "و هنا الفخ! هاد la contribution كتحيد غير les amendes. المبلغ ديال الشيك باقي دين، و le bénéficiaire خاصو يتخلص."
+   },
+   {
+    "label": "مثال 1",
+    "titre": "Une SARL",
+    "sous": "عندها <span class='f'>3</span> chèques impayés",
+    "icone": "🏢",
+    "items": [
+     "✓ 200 000 + 150 000|➕",
+     "✓ + 50 000 = 400 000 DH|🧾"
+    ],
+    "texte": "مثال : <b>SARL</b> عندها <span class='f'>3</span> شيكات : <span class='f'>200 000 + 150 000 + 50 000 = 400 000 DH</span>.",
+    "voix": "مثال أول: SARL عندها تلاتة ديال الشيكات: deux cent mille، و cent cinquante mille، و cinquante mille. المجموع quatre cent mille dirhams كاملين."
+   },
+   {
+    "label": "الحساب",
+    "titre": "<span class='f'>6 000 DH</span>",
+    "sous": "أقل من <span class='f'>50 000 DH</span>",
+    "icone": "🧮",
+    "items": [
+     "✓ 400 000 × 1,5%|✖️",
+     "✓ = 6 000 DH|✅"
+    ],
+    "texte": "<span class='f'>400 000 × 1,5% = 6 000 DH</span>، و هادشي أقل من le plafond ديال <span class='f'>50 000 DH</span>.",
+    "voix": "quatre cent mille ضرب un virgule cinq pour cent، يعني six mille dirhams. أقل من le plafond، إذن هادا هو اللي كتخلص."
+   },
+   {
+    "label": "مثال 2",
+    "titre": "Personne physique",
+    "sous": "chèques ب <span class='f'>900 000 DH</span>",
+    "icone": "🧑",
+    "items": [
+     "✓ 900 000 × 1,5% = 13 500|✖️",
+     "✓ Plafond : 10 000 DH|🔒"
+    ],
+    "texte": "personne physique عندها <span class='f'>900 000 DH</span> : الحساب كيعطي <span class='f'>13 500 DH</span>، و لكن كتخلص غير <span class='f'>10 000 DH</span>.",
+    "voix": "مثال تاني: personne physique عندها neuf cent mille dirhams. الحساب كيعطي treize mille cinq cents، و لكن مع le plafond كتخلص غير dix mille فقط."
+   },
+   {
+    "label": "الخلاصة",
+    "titre": "راجع الملفات",
+    "sous": "ديالك و ديال les clients",
+    "icone": "✅",
+    "items": [
+     "✓ جمع les chèques impayés|📋",
+     "✓ قارن مع la régularisation|⚖️"
+    ],
+    "texte": "الخلاصة : جمع <b>les chèques impayés</b> القدام، و قارن هاد contribution مع <b>la régularisation</b> العادية.",
+    "voix": "الخلاصة: جمع les chèques impayés القدام، و قارن هاد la contribution مع la régularisation العادية قبل ما تخلص."
+   },
+   {
+    "label": "تابعنا",
+    "titre": "تابع الصفحة",
+    "sous": "Fiscalité · Comptabilité · Excel",
+    "icone": "🔔",
+    "ton": "k",
+    "items": [
+     "✓ معلومة مفيدة كل نهار|💡"
+    ],
+    "texte": "إلا عجباتك المعلومة، <b>تابع الصفحة</b> و پارتاجيها مع صحابك المحاسبين.",
+    "voix": "إلا عجباتك المعلومة، تابع الصفحة، و پارتاجيها مع صحابك المحاسبين."
+   }
+  ]
+ }
+]

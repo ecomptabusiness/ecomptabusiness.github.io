@@ -72,6 +72,13 @@
    "sujet": "Récap LF 2027 (dès 1/1/2027) : 5 changements — auto-entrepreneur 100 000 DH par client et RAS 20 % sur l'excédent (exemple 130 000 → 6 000 au lieu de 15 000), loyers : dispense de RAS jusqu'à 60 000 DH/an (exemple 4 500/mois), indemnité de stage 8 000 DH/mois pour les contrats conclus dès 1/1/2027 (piège), attestation de régularité fiscale 90 jours (RAS TVA 75 %/100 %), excédent de RAS TVA restitué sur demande sous 30 jours ; étape eCompta TVA",
    "fichier": "tiktok/2027-01-01_ex.mp4",
    "voix": true
+  },
+  {
+   "date": "2027-01-02",
+   "type": "EXPLICATION",
+   "sujet": "Chèques impayés (LF 2027, art. 7 ter) : contribution libératoire des amendes de 1,5 % du montant, chèques présentés jusqu'au 31/12/2026 non régularisés quel que soit le rang, paiement en une fois en 2027, plafond 10 000 DH personne physique / 50 000 DH personne morale quel que soit le nombre de chèques ; piège : ne libère pas de la dette envers le bénéficiaire ; exemples SARL 400 000 → 6 000 DH, personne physique 900 000 → 13 500 plafonné à 10 000",
+   "fichier": "tiktok/2027-01-02_ex.mp4",
+   "voix": true
   }
  ]
 }
